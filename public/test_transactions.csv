@@ -1,0 +1,461 @@
+id,timestamp,cardFingerprint,bin,lastFour,amount,currency,status,email,ipAddress,deviceFingerprint,shippingCountry,shippingAddress,cardIssuingCountry,transactionCountry
+txn_00001,2025-02-25T06:01:27.000Z,card_rIKhUBpZ,545301,5806,167.03,BRL,approved,andrepinto@uol.com.br,191.37.197.150,device_RHtmRsXD,BR,"Rua Bela Cintra 1496, Florianópolis, SC",BR,BR
+txn_00002,2025-02-25T06:01:50.000Z,card_NNWwX8Qb,411111,3745,426.69,BRL,approved,lucaslopes@hotmail.com,201.22.197.184,device_PN470D1T,BR,"Av. Rebouças 1670, Belo Horizonte, MG",BR,BR
+txn_00003,2025-02-25T06:03:34.000Z,card_2Qr3p4nk,402587,4478,158.99,BRL,declined,otavio_monteiro@yahoo.com.br,179.108.64.75,device_ePDTpp1c,BR,"Rua Pamplona 674, Recife, PE",BR,BR
+txn_00004,2025-02-25T06:11:01.000Z,card_OyOUJiXp,545301,9416,210.95,BRL,approved,joaosilva@uol.com.br,186.214.225.47,device_HTBMhBzX,BR,"Av. Ipiranga 115, Brasília, DF",BR,BR
+txn_00005,2025-02-25T06:15:19.000Z,card_Rbtp0R0B,539478,6719,355.93,BRL,approved,daniel_nunes@terra.com.br,189.40.21.207,device_7xj7mPED,BR,"Rua da Mooca 1605, Fortaleza, CE",BR,BR
+txn_00006,2025-02-25T06:16:08.000Z,card_gi4FCEbN,422942,4467,413.95,BRL,approved,juliana_melo@uol.com.br,186.214.129.50,device_FhWmtDTi,BR,"Rua José Bonifácio 2274, Florianópolis, SC",BR,BR
+txn_00007,2025-02-25T06:17:56.000Z,card_co3MdEJX,539478,5259,232.24,BRL,approved,gabrielasilva76@uol.com.br,186.214.168.213,device_YOaBLLr0,BR,"Av. São João 1198, Recife, PE",BR,BR
+txn_00008,2025-02-25T06:35:59.000Z,card_UxgGhkbx,539478,2321,219.32,BRL,approved,igor.moreira@hotmail.com,177.38.197.135,device_ytmrZX7Q,BR,"Rua Vergueiro 589, Belo Horizonte, MG",BR,BR
+txn_00009,2025-02-25T06:36:41.000Z,card_gTei5TiF,516220,8812,194.56,BRL,declined,daniel_costa@gmail.com,201.22.91.250,device_oaKwON5U,BR,"Rua Peixoto Gomide 865, Florianópolis, SC",BR,BR
+txn_00010,2025-02-25T06:38:42.000Z,card_qCKKwhVG,401135,3157,187.8,BRL,approved,larissa.melo@uol.com.br,187.55.226.206,device_Gv7AJb4q,BR,"Rua Oscar Freire 2057, Brasília, DF",BR,BR
+txn_00011,2025-02-25T06:47:19.000Z,card_Sc8lQm8L,545301,4864,199.85,BRL,approved,ana_martins87@uol.com.br,189.40.21.98,device_akbxMIUE,BR,"Rua Oscar Freire 2447, Florianópolis, SC",BR,BR
+txn_00012,2025-02-25T06:52:03.000Z,card_YS6S2jdf,545301,4006,56.6,BRL,approved,gabriela_carvalho82@yahoo.com.br,189.40.84.87,device_QsxbhHSk,BR,"Av. Interlagos 2226, Fortaleza, CE",BR,BR
+txn_00013,2025-02-25T06:55:51.000Z,card_LCRYypui,405060,8932,1022.48,BRL,approved,marcos.teixeira.art@gmail.com,179.108.215.226,device_qVpBlGlx,BR,"Av. Interlagos 1673, Santos, SP",BR,BR
+txn_00014,2025-02-25T06:56:08.000Z,card_nSMdwrJt,539478,8550,106.78,BRL,approved,rafaela.nunes@terra.com.br,177.38.209.77,device_xe67fuDt,BR,"Av. Santo Amaro 1971, Santos, SP",BR,BR
+txn_00015,2025-02-25T07:00:02.000Z,card_WVn26f8Q,401135,7352,235.52,BRL,approved,daniel_almeida42@gmail.com,189.40.8.38,device_v6oKv6Yt,BR,"Rua Voluntários da Pátria 1151, Brasília, DF",BR,BR
+txn_00016,2025-02-25T07:03:53.000Z,card_xnSviMXG,405060,6801,497.39,BRL,declined,matheusrodrigues72@terra.com.br,189.40.109.152,device_oK8sn5dr,BR,"Rua Augusta 1573, Rio de Janeiro, RJ",BR,BR
+txn_00017,2025-02-25T07:09:25.000Z,card_zWHS5VgI,516220,7453,483.78,BRL,approved,lucas.teixeira5@uol.com.br,179.108.230.231,device_6Sa2bgQs,BR,"Rua Augusta 405, Santos, SP",BR,BR
+txn_00018,2025-02-25T07:10:13.000Z,card_ktIyEyPW,422942,3250,143.78,BRL,approved,marcos_carvalho90@terra.com.br,201.22.54.119,device_vra4fHKy,BR,"Rua Consolação 597, Campinas, SP",BR,BR
+txn_00019,2025-02-25T07:10:50.000Z,card_B1WAM4iW,535350,2624,440.81,BRL,approved,gustavo.silva@terra.com.br,191.37.197.179,device_nVbVVidn,BR,"Av. Santo Amaro 1470, Salvador, BA",BR,BR
+txn_00020,2025-02-25T07:10:58.000Z,card_isVfGbOJ,422942,9978,410.41,BRL,approved,fernanda_correia@outlook.com,201.22.243.138,device_aFYrxEJj,BR,"Rua Haddock Lobo 921, Brasília, DF",BR,BR
+txn_00021,2025-02-25T07:13:50.000Z,card_Fzpqzacq,402587,3775,147.29,BRL,approved,temp_user_2025@guerrillamail.com,186.214.169.112,device_lisqFov4,BR,"Rua Peixoto Gomide 2084, Santos, SP",BR,BR
+txn_00022,2025-02-25T07:14:04.000Z,card_BU9T4nXU,422942,9025,229.79,BRL,approved,camilalima@terra.com.br,189.40.105.36,device_S2oaQ5eR,BR,"Av. Rebouças 1750, Brasília, DF",BR,BR
+txn_00023,2025-02-25T07:14:54.000Z,card_0TN6fo6o,539478,9130,311.79,BRL,approved,igorsilva77@gmail.com,186.214.251.36,device_EcdQcopg,BR,"Av. Brigadeiro Faria Lima 1115, Rio de Janeiro, RJ",BR,BR
+txn_00024,2025-02-25T07:15:46.000Z,card_7G5xr2hR,516220,1944,412.38,BRL,approved,ricardo.silva10@gmail.com,186.214.43.18,device_f4DIj3uD,BR,"Rua Oscar Freire 260, Rio de Janeiro, RJ",BR,BR
+txn_00025,2025-02-25T07:17:23.000Z,card_6AC9idzK,411111,7401,40.34,BRL,approved,anarodrigues99@yahoo.com.br,187.55.175.125,device_azcLvYhV,BR,"Rua Bela Cintra 2075, Florianópolis, SC",BR,BR
+txn_00026,2025-02-25T07:19:40.000Z,card_ZdRa9wP2,411111,4977,224.46,BRL,declined,anamonteiro@uol.com.br,189.40.146.33,device_TZQ0yMg5,BR,"Av. Rebouças 2113, Fortaleza, CE",BR,BR
+txn_00027,2025-02-25T07:19:51.000Z,card_VdZpugM2,405060,2662,393.95,BRL,approved,matheus_cardoso50@yahoo.com.br,189.40.158.198,device_qjv1GS3D,BR,"Rua Bela Cintra 1365, São Paulo, SP",BR,BR
+txn_00028,2025-02-25T07:20:31.000Z,card_MTug7QY6,411111,7399,30.79,BRL,approved,igor_ribeiro12@yahoo.com.br,200.193.208.93,device_zn5qom9j,BR,"Av. São João 1330, Florianópolis, SC",BR,BR
+txn_00029,2025-02-25T07:22:54.000Z,card_bva3HYiI,405060,3653,332.08,BRL,approved,eduardo.barbosa24@terra.com.br,200.193.22.235,device_rN8YhYjK,BR,"Av. Brigadeiro Faria Lima 2368, Brasília, DF",BR,BR
+txn_00030,2025-02-25T07:33:16.000Z,card_ret4T5dp,539478,5881,265.44,BRL,approved,leticia_pereira@terra.com.br,191.37.68.145,device_q9JKqELs,BR,"Rua Haddock Lobo 1017, Belo Horizonte, MG",BR,BR
+txn_00031,2025-02-25T07:43:36.000Z,card_JiuZcZue,545301,4245,432.8,BRL,approved,ana.melo@uol.com.br,177.38.246.55,device_uhRvXUc8,BR,"Av. Santo Amaro 2244, Brasília, DF",BR,BR
+txn_00032,2025-02-25T07:44:03.000Z,card_z2Vs5GvX,457632,3168,383.88,BRL,approved,fabiooliveira@hotmail.com,177.38.11.119,device_6Ythhvuz,BR,"Rua Augusta 1524, Campinas, SP",BR,BR
+txn_00033,2025-02-25T07:44:57.000Z,card_DkHOYKJt,545301,7803,82.01,BRL,approved,brunolima52@gmail.com,179.108.247.235,device_cII4ueWn,BR,"Rua Barão de Itapetininga 501, Curitiba, PR",BR,BR
+txn_00034,2025-02-25T07:47:26.000Z,card_Tj59fxOB,457632,4558,52.14,BRL,approved,rafaela_ferreira27@uol.com.br,201.22.249.119,device_zImjc1j0,BR,"Rua Bela Cintra 467, Brasília, DF",BR,BR
+txn_00035,2025-02-25T07:49:00.000Z,card_bCo2RdAE,457632,4939,156.04,BRL,approved,thiago.almeida92@yahoo.com.br,179.108.91.206,device_VQtevYHV,BR,"Rua Augusta 1204, Florianópolis, SC",BR,BR
+txn_00036,2025-02-25T07:51:29.000Z,card_ijez9Lu2,402587,3689,381.33,BRL,approved,daniel_carvalho@yahoo.com.br,187.55.221.73,device_CBs6SsUG,BR,"Rua Voluntários da Pátria 2471, São Paulo, SP",BR,BR
+txn_00037,2025-02-25T07:55:00.000Z,card_IpnAjgHT,405060,8016,373.1,BRL,approved,mariaalmeida@yahoo.com.br,189.40.200.127,device_8mt3SDgF,BR,"Rua Voluntários da Pátria 20, Fortaleza, CE",BR,BR
+txn_00038,2025-02-25T07:59:18.000Z,card_CZ7lb392,545301,5853,367.41,BRL,approved,beatriz_lopes@uol.com.br,201.22.139.105,device_W4CqXY4g,BR,"Rua Haddock Lobo 1498, Recife, PE",BR,BR
+txn_00039,2025-02-25T08:00:24.000Z,card_MnVmatxd,401135,8617,67.66,BRL,approved,joao.souza55@hotmail.com,186.214.220.234,device_669fWsg8,BR,"Av. Santo Amaro 1934, Recife, PE",BR,BR
+txn_00040,2025-02-25T08:01:00.000Z,card_MTug7QY6,411111,7399,298,BRL,approved,igor_ribeiro12@yahoo.com.br,200.193.208.93,device_zn5qom9j,BR,"Av. São João 1330, Florianópolis, SC",BR,BR
+txn_00041,2025-02-25T08:01:04.000Z,card_Ab5bf9zC,401135,5539,344.54,BRL,declined,ricardocosta@uol.com.br,200.193.166.244,device_wzL6dUh8,BR,"Rua Haddock Lobo 571, Salvador, BA",BR,BR
+txn_00042,2025-02-25T08:14:35.000Z,card_PZUi8yUX,356600,2280,330.05,BRL,approved,yuki.tanaka.travel@gmail.com,179.108.45.107,device_P0Tk3udv,BR,"Rua Voluntários da Pátria 1092, Rio de Janeiro, RJ",JP,BR
+txn_00043,2025-02-25T08:15:38.000Z,card_Uqc5W6Vs,457632,6641,286.29,BRL,approved,bruno.teixeira@gmail.com,200.193.192.137,device_XPQeKTRK,BR,"Av. Paulista 249, Florianópolis, SC",BR,BR
+txn_00044,2025-02-25T08:16:33.000Z,card_4vYUca1C,411111,6847,36.52,BRL,approved,leticiacorreia@outlook.com,200.193.131.36,device_Oc9zIawB,BR,"Rua Augusta 1600, Recife, PE",BR,BR
+txn_00045,2025-02-25T08:19:34.000Z,card_Mnh37ocQ,457632,4927,402.61,BRL,approved,nelsonnunes24@uol.com.br,186.214.31.83,device_2QpJ7Iyq,BR,"Av. Rebouças 2385, Brasília, DF",BR,BR
+txn_00046,2025-02-25T08:19:55.000Z,card_rYgbjI4a,422942,2253,303.47,BRL,approved,pedro.pinto@hotmail.com,201.22.242.140,device_BZ3SsjJa,BR,"Av. Paulista 1450, Porto Alegre, RS",BR,BR
+txn_00047,2025-02-25T08:20:55.000Z,card_f8UaWkt1,405060,2676,1037.68,BRL,approved,roberto.silva.premium@gmail.com,201.22.28.69,device_nYSj7BGO,BR,"Rua da Mooca 324, Porto Alegre, RS",BR,BR
+txn_00048,2025-02-25T08:21:08.000Z,card_NujU8FjC,535350,7332,200.85,BRL,approved,paulo.silva91@outlook.com,177.38.12.16,device_ZTcDd3Vq,BR,"Rua Consolação 180, Porto Alegre, RS",BR,BR
+txn_00049,2025-02-25T08:22:29.000Z,card_fLNSJSp3,402587,1275,427.23,BRL,approved,wagner_costa@hotmail.com,200.193.40.239,device_GBzPEhJ9,BR,"Av. Brigadeiro Faria Lima 2183, Santos, SP",BR,BR
+txn_00050,2025-02-25T08:22:45.000Z,card_3g4MIVgP,401135,6853,264.06,BRL,approved,otavio.ramos69@outlook.com,191.37.160.221,device_jXdXWoyU,BR,"Av. Brigadeiro Faria Lima 1642, Santos, SP",BR,BR
+txn_00051,2025-02-25T08:22:58.000Z,card_fPiN8ABU,516220,2236,62.32,BRL,approved,ana.ramos@hotmail.com,191.37.218.36,device_iPyCNmBh,BR,"Rua Peixoto Gomide 1434, Curitiba, PR",BR,BR
+txn_00052,2025-02-25T08:24:33.000Z,card_WT2ZhmDo,539478,2308,36.71,BRL,approved,ivan.gomes@gmail.com,200.193.87.84,device_eKSbT5kQ,BR,"Av. São João 2051, Rio de Janeiro, RJ",BR,BR
+txn_00053,2025-02-25T08:24:34.000Z,card_4aeaBQF8,411111,9864,353.73,BRL,approved,juliana_teixeira@gmail.com,201.22.112.193,device_DWXbltDO,BR,"Rua Vergueiro 1039, Belo Horizonte, MG",BR,BR
+txn_00054,2025-02-25T08:25:47.000Z,card_Ez81Eakx,491761,3614,256.99,BRL,approved,hans.mueller42@gmail.com,201.22.101.88,device_Hjuwsiby,BR,"Rua Barão de Itapetininga 1475, Florianópolis, SC",DE,BR
+txn_00055,2025-02-25T08:25:56.000Z,card_kqoyaQxR,401135,3417,351.83,BRL,approved,ivan_silva@terra.com.br,186.214.142.71,device_mS9Gz5wg,BR,"Rua Voluntários da Pátria 1199, Porto Alegre, RS",BR,BR
+txn_00056,2025-02-25T08:26:13.000Z,card_rsukcuFN,545301,8566,461.15,BRL,approved,paulocorreia@gmail.com,191.37.104.93,device_ourdrSnH,BR,"Rua Pamplona 2340, Porto Alegre, RS",BR,BR
+txn_00057,2025-02-25T08:26:49.000Z,card_07PdhNu4,545301,9530,452.57,BRL,approved,beatrizmartins@uol.com.br,201.22.77.32,device_AUdgSBiN,BR,"Av. Rebouças 2358, Belo Horizonte, MG",BR,BR
+txn_00058,2025-02-25T08:30:00.000Z,card_uiBkNgXE,535350,9204,386.5,BRL,approved,camila_lopes33@hotmail.com,186.214.117.152,device_hdQBflhD,BR,"Rua Peixoto Gomide 930, Brasília, DF",BR,BR
+txn_00059,2025-02-25T08:30:12.000Z,card_HtTm72kZ,535350,8612,396.8,BRL,approved,wagner_oliveira@terra.com.br,200.193.57.160,device_5WI1FwB0,BR,"Rua Peixoto Gomide 1107, Santos, SP",BR,BR
+txn_00060,2025-02-25T08:31:16.000Z,card_co3MdEJX,539478,5259,84.56,BRL,approved,gabrielasilva76@uol.com.br,186.214.168.213,device_YOaBLLr0,BR,"Av. São João 1198, Recife, PE",BR,BR
+txn_00061,2025-02-25T08:31:18.000Z,card_UxgGhkbx,539478,2321,417.27,BRL,approved,igor.moreira@hotmail.com,177.38.197.135,device_ytmrZX7Q,BR,"Rua Vergueiro 589, Belo Horizonte, MG",BR,BR
+txn_00062,2025-02-25T08:32:08.000Z,card_rIKhUBpZ,545301,5806,54.85,BRL,approved,andrepinto@uol.com.br,191.37.197.150,device_RHtmRsXD,BR,"Rua Bela Cintra 1496, Florianópolis, SC",BR,BR
+txn_00063,2025-02-25T08:37:28.000Z,card_pQ0wkmzf,539478,3946,66.81,BRL,approved,mariafreitas@yahoo.com.br,179.108.117.182,device_vlBHHDek,BR,"Av. Interlagos 970, São Paulo, SP",BR,BR
+txn_00064,2025-02-25T08:39:02.000Z,card_fqJKYc1D,545301,1006,118.48,BRL,approved,daniel_almeida@terra.com.br,189.40.223.186,device_nr9FVbDO,BR,"Rua Vergueiro 2320, Fortaleza, CE",BR,BR
+txn_00065,2025-02-25T08:39:18.000Z,card_I3JopneZ,539478,2483,452.72,BRL,approved,ivan.araujo31@gmail.com,187.55.208.158,device_lXn59yZA,BR,"Av. Brigadeiro Faria Lima 2021, Belo Horizonte, MG",BR,BR
+txn_00066,2025-02-25T08:41:23.000Z,card_c2hObrwB,457632,3206,90.61,BRL,approved,nelson.barbosa96@hotmail.com,191.37.100.224,device_zeEFu0wb,BR,"Rua Consolação 203, Rio de Janeiro, RJ",BR,BR
+txn_00067,2025-02-25T08:42:24.000Z,card_PgSNwZvY,401135,1813,67.22,BRL,approved,leticiaaraujo59@uol.com.br,177.38.191.14,device_7zgXSIm9,BR,"Av. Interlagos 1995, Campinas, SP",BR,BR
+txn_00068,2025-02-25T08:43:34.000Z,card_RfCDGql5,405060,3708,473.88,BRL,declined,ana.cardoso36@uol.com.br,177.38.147.210,device_yopsqalz,BR,"Rua José Bonifácio 1608, Rio de Janeiro, RJ",BR,BR
+txn_00069,2025-02-25T08:46:51.000Z,card_t5arAzQy,535350,7502,146.85,BRL,approved,beatriz.souza88@uol.com.br,200.193.122.250,device_RY9hlVqf,BR,"Rua da Mooca 828, Curitiba, PR",BR,BR
+txn_00070,2025-02-25T08:48:55.000Z,card_TcWYPcCR,402587,1320,185.7,BRL,declined,camilavieira@outlook.com,191.37.90.61,device_1ZrEaKCV,BR,"Av. Paulista 794, São Paulo, SP",BR,BR
+txn_00071,2025-02-25T08:49:54.000Z,card_IAwAIRaM,457632,4336,300.93,BRL,approved,mariagomes@gmail.com,179.108.17.92,device_H3qiSZTS,BR,"Rua Barão de Itapetininga 396, Florianópolis, SC",BR,BR
+txn_00072,2025-02-25T08:49:57.000Z,card_RIKoyNBD,545301,3472,224.7,BRL,approved,rafaelcorreia86@hotmail.com,186.214.138.15,device_oTRIiLAG,BR,"Rua Consolação 2082, Belo Horizonte, MG",BR,BR
+txn_00073,2025-02-25T08:51:56.000Z,card_ezRGXizI,457632,9132,326.67,BRL,approved,carlosramos@yahoo.com.br,186.214.199.29,device_tmNbwBeo,BR,"Rua XV de Novembro 2187, São Paulo, SP",BR,BR
+txn_00074,2025-02-25T08:54:27.000Z,card_7G5xr2hR,516220,1944,85.42,BRL,approved,ricardo.silva10@gmail.com,186.214.43.18,device_f4DIj3uD,BR,"Rua Oscar Freire 260, Rio de Janeiro, RJ",BR,BR
+txn_00075,2025-02-25T08:54:38.000Z,card_8J9TUnVF,457632,4995,200.35,BRL,approved,wagnerpereira@gmail.com,177.38.106.27,device_d38bUowk,BR,"Av. Rebouças 1119, Recife, PE",BR,BR
+txn_00076,2025-02-25T08:57:23.000Z,card_XTeTJNhO,545301,4202,304.49,BRL,approved,thiago_souza@uol.com.br,179.108.165.78,device_HuF621RK,BR,"Av. Brigadeiro Faria Lima 1355, Campinas, SP",BR,BR
+txn_00077,2025-02-25T08:57:24.000Z,card_nHjd68iY,545301,6565,39.97,BRL,approved,leonardo_correia41@hotmail.com,186.214.122.231,device_LoEukhPQ,BR,"Av. Interlagos 88, Florianópolis, SC",BR,BR
+txn_00078,2025-02-25T09:04:30.000Z,card_pTMr2mOC,516220,8016,143.1,BRL,approved,igor.nunes@outlook.com,201.22.251.239,device_MXVOox8X,BR,"Rua Augusta 1241, Belo Horizonte, MG",BR,BR
+txn_00079,2025-02-25T09:05:36.000Z,card_QJwxunzC,539478,4970,163.84,BRL,approved,beatrizlima13@uol.com.br,186.214.241.247,device_s8jNxtqd,BR,"Av. Ipiranga 1682, Fortaleza, CE",BR,BR
+txn_00080,2025-02-25T09:09:10.000Z,card_2EqVTH7J,539478,1108,89.58,BRL,approved,diegosilva44@uol.com.br,177.38.10.238,device_4VIfDqzB,BR,"Rua XV de Novembro 1490, São Paulo, SP",BR,BR
+txn_00081,2025-02-25T09:09:17.000Z,card_c2hObrwB,457632,3206,112.65,BRL,approved,nelson.barbosa96@hotmail.com,191.37.100.224,device_zeEFu0wb,BR,"Rua Consolação 203, Rio de Janeiro, RJ",BR,BR
+txn_00082,2025-02-25T09:10:45.000Z,card_lw9KKC19,545301,2970,417.63,BRL,approved,igornunes27@outlook.com,200.193.132.240,device_uDRXiypC,BR,"Rua José Bonifácio 2270, Salvador, BA",BR,BR
+txn_00083,2025-02-25T09:12:04.000Z,card_xLclgkic,411111,8271,327.78,BRL,approved,gabrielapereira69@uol.com.br,187.55.59.253,device_mCE428Rf,BR,"Rua Bela Cintra 334, Rio de Janeiro, RJ",BR,BR
+txn_00084,2025-02-25T09:14:25.000Z,card_f8UaWkt1,405060,2676,2158.91,BRL,approved,roberto.silva.premium@gmail.com,201.22.28.69,device_nYSj7BGO,BR,"Rua Peixoto Gomide 1523, Belo Horizonte, MG",BR,BR
+txn_00085,2025-02-25T09:16:15.000Z,card_3uMB1Bqe,405060,7288,375.98,BRL,declined,eduardo.vieira@gmail.com,187.55.234.97,device_LJgWDfCS,BR,"Rua Voluntários da Pátria 294, Belo Horizonte, MG",BR,BR
+txn_00086,2025-02-25T09:16:49.000Z,card_T6QSDrAi,457632,7775,43.73,BRL,declined,leonardo_oliveira@yahoo.com.br,187.55.26.39,device_Og2iKVuf,BR,"Rua Oscar Freire 1341, Porto Alegre, RS",BR,BR
+txn_00087,2025-02-25T09:18:44.000Z,card_Fzpqzacq,402587,3775,120.4,BRL,approved,temp_user_2025@guerrillamail.com,186.214.169.112,device_lisqFov4,BR,"Rua Oscar Freire 1774, Brasília, DF",BR,BR
+txn_00088,2025-02-25T09:19:24.000Z,card_72s7es7B,422942,9597,99.38,BRL,approved,diegoalmeida@yahoo.com.br,200.193.65.149,device_OaMZ47iy,BR,"Av. Brigadeiro Faria Lima 1863, Recife, PE",BR,BR
+txn_00089,2025-02-25T09:20:32.000Z,card_MnVmatxd,401135,8617,275.13,BRL,approved,joao.souza55@hotmail.com,186.214.220.234,device_669fWsg8,BR,"Av. Santo Amaro 1934, Recife, PE",BR,BR
+txn_00090,2025-02-25T09:21:25.000Z,card_NoxEBW2V,516220,5067,162.9,BRL,approved,ricardo_ribeiro6@gmail.com,179.108.121.201,device_LhqNzJm4,BR,"Rua Barão de Itapetininga 2299, Campinas, SP",BR,BR
+txn_00091,2025-02-25T09:23:26.000Z,card_t1KuxMKk,402587,3933,166.23,BRL,approved,rafaela_costa@hotmail.com,201.22.30.99,device_IwlQz2Jv,BR,"Rua José Bonifácio 1587, Santos, SP",BR,BR
+txn_00092,2025-02-25T09:23:47.000Z,card_PgSNwZvY,401135,1813,472.24,BRL,approved,leticiaaraujo59@uol.com.br,177.38.191.14,device_7zgXSIm9,BR,"Av. Interlagos 1995, Campinas, SP",BR,BR
+txn_00093,2025-02-25T09:24:14.000Z,card_bANCyH3w,539478,9506,231.02,BRL,approved,nelsonbarbosa@gmail.com,201.22.238.248,device_zH6hcGdN,BR,"Rua Barão de Itapetininga 1197, Porto Alegre, RS",BR,BR
+txn_00094,2025-02-25T09:25:52.000Z,card_ZqOxihGO,516220,3542,90.88,BRL,approved,daniel.vieira42@terra.com.br,200.193.210.87,device_aN0IISd1,BR,"Rua Consolação 60, Campinas, SP",BR,BR
+txn_00095,2025-02-25T09:31:11.000Z,card_jfU6stpj,405060,4594,1518.89,BRL,approved,carolina.costa.vip@hotmail.com,187.55.61.4,device_KrFK3CA8,BR,"Av. Brigadeiro Faria Lima 1768, Santos, SP",BR,BR
+txn_00096,2025-02-25T09:32:56.000Z,card_JmGonQaa,516220,8444,395.82,BRL,approved,otavio_teixeira@outlook.com,186.214.215.51,device_uuoHN0Ro,BR,"Rua José Bonifácio 974, Florianópolis, SC",BR,BR
+txn_00097,2025-02-25T09:33:29.000Z,card_xZ74xpu7,516220,8930,138.34,BRL,approved,leticia.rodrigues34@gmail.com,177.38.116.65,device_rTbm42Xo,BR,"Av. Rebouças 554, Rio de Janeiro, RJ",BR,BR
+txn_00098,2025-02-25T09:37:00.000Z,card_morypWdE,422942,6171,82.68,BRL,approved,gustavo.nunes@terra.com.br,201.22.3.137,device_nO6KRRSU,BR,"Rua Peixoto Gomide 2451, Brasília, DF",BR,BR
+txn_00099,2025-02-25T09:37:10.000Z,card_qXdgfgh0,516220,8188,479.31,BRL,approved,viniciusgomes@outlook.com,200.193.102.35,device_bai94yxK,BR,"Av. Brigadeiro Faria Lima 1696, Belo Horizonte, MG",BR,BR
+txn_00100,2025-02-25T09:37:43.000Z,card_HpgSxx4X,401135,4816,366.15,BRL,approved,rafael_araujo@yahoo.com.br,187.55.175.55,device_iRDTVdgQ,BR,"Av. Brigadeiro Faria Lima 703, Porto Alegre, RS",BR,BR
+txn_00101,2025-02-25T09:41:39.000Z,card_0TN6fo6o,539478,9130,432.08,BRL,approved,igorsilva77@gmail.com,186.214.251.36,device_EcdQcopg,BR,"Av. Brigadeiro Faria Lima 1115, Rio de Janeiro, RJ",BR,BR
+txn_00102,2025-02-25T09:43:35.000Z,card_JPqJKQ4Q,535350,7442,360.46,BRL,approved,igor_ramos55@yahoo.com.br,201.22.190.20,device_Ye68qyeo,BR,"Rua Voluntários da Pátria 809, São Paulo, SP",BR,BR
+txn_00103,2025-02-25T09:43:40.000Z,card_Fogzqs2H,457632,2201,417.59,BRL,approved,paulo_ferreira@hotmail.com,189.40.80.125,device_AmKYSKhM,BR,"Rua Bela Cintra 1204, Santos, SP",BR,BR
+txn_00104,2025-02-25T09:45:10.000Z,card_nHjd68iY,545301,6565,443.38,BRL,approved,leonardo_correia41@hotmail.com,186.214.122.231,device_LoEukhPQ,BR,"Av. Interlagos 88, Florianópolis, SC",BR,BR
+txn_00105,2025-02-25T09:49:25.000Z,card_vhY0dvcC,411111,4847,77.95,BRL,approved,juliana.lopes@uol.com.br,201.22.71.117,device_di2kzpAA,BR,"Rua XV de Novembro 2040, Porto Alegre, RS",BR,BR
+txn_00106,2025-02-25T09:55:44.000Z,card_hXTLSUE6,539478,2909,156.76,BRL,approved,carlos.mendes@yahoo.com.br,186.214.209.110,device_6M6XrHK8,BR,"Av. São João 745, Porto Alegre, RS",BR,BR
+txn_00107,2025-02-25T09:56:26.000Z,card_pxS7tBpD,401135,5773,124.47,BRL,approved,gabrielcorreia83@yahoo.com.br,187.55.72.229,device_MpaTzaTC,BR,"Rua XV de Novembro 167, Santos, SP",BR,BR
+txn_00108,2025-02-25T09:57:30.000Z,card_cEc61AV8,535350,9635,277.1,BRL,pending,jorge_vieira@hotmail.com,200.193.10.194,device_eM1AFGPF,BR,"Rua Barão de Itapetininga 919, Santos, SP",BR,BR
+txn_00109,2025-02-25T10:01:04.000Z,card_Ez81Eakx,491761,3614,255.19,BRL,approved,hans.mueller42@gmail.com,201.22.101.88,device_Hjuwsiby,BR,"Rua Voluntários da Pátria 361, Rio de Janeiro, RJ",DE,BR
+txn_00110,2025-02-25T10:01:22.000Z,card_aIfWZRZY,535350,4747,89.93,BRL,approved,juliana.souza@uol.com.br,179.108.75.166,device_3jjTJJhP,BR,"Av. Interlagos 1307, Belo Horizonte, MG",BR,BR
+txn_00111,2025-02-25T10:01:42.000Z,card_EguvZBH9,411111,8712,272.91,BRL,approved,matheussilva@uol.com.br,187.55.93.252,device_PMEsKIxg,BR,"Av. Rebouças 1548, Curitiba, PR",BR,BR
+txn_00112,2025-02-25T10:04:15.000Z,card_GQ5aHANE,535350,7651,284.14,BRL,approved,leonardogomes@uol.com.br,179.108.106.129,device_Q05JIZwC,BR,"Rua Vergueiro 58, Santos, SP",BR,BR
+txn_00113,2025-02-25T10:04:24.000Z,card_15LXWJnI,535350,4819,287.06,BRL,approved,anabarbosa@terra.com.br,186.214.188.31,device_tGf444pd,BR,"Rua José Bonifácio 804, Santos, SP",BR,BR
+txn_00114,2025-02-25T10:04:44.000Z,card_bRefWyef,402587,4060,264.95,BRL,approved,wagnerbarbosa47@yahoo.com.br,191.37.102.146,device_mWrRMwl4,BR,"Av. Ipiranga 2041, Santos, SP",BR,BR
+txn_00115,2025-02-25T10:04:46.000Z,card_7fVkPSvH,535350,6317,187.62,BRL,approved,jorgemonteiro@outlook.com,177.38.16.54,device_Qv3DRKPI,BR,"Rua Augusta 742, Florianópolis, SC",BR,BR
+txn_00116,2025-02-25T10:08:29.000Z,card_eWqbsSKO,411111,1063,323.93,BRL,approved,wagner.silva62@uol.com.br,189.40.89.223,device_dZUyqVRd,BR,"Rua Haddock Lobo 2260, Porto Alegre, RS",BR,BR
+txn_00117,2025-02-25T10:08:44.000Z,card_t4ODmQ29,545301,2068,337.02,BRL,approved,henrique.pereira50@outlook.com,177.38.194.47,device_ltG24Vca,BR,"Rua XV de Novembro 2235, Salvador, BA",BR,BR
+txn_00118,2025-02-25T10:09:41.000Z,card_ZAlZuatH,405060,2629,481.44,BRL,approved,thiagocorreia@outlook.com,191.37.167.235,device_Twwij7eX,BR,"Rua Voluntários da Pátria 1214, Brasília, DF",BR,BR
+txn_00119,2025-02-25T10:10:40.000Z,card_SKYFzKVt,405060,1995,307.13,BRL,approved,maria.teixeira76@gmail.com,187.55.56.103,device_dNuv8n51,BR,"Rua XV de Novembro 1466, Campinas, SP",BR,BR
+txn_00120,2025-02-25T10:11:53.000Z,card_CiBF9VQ4,539478,4097,68.19,BRL,approved,felipenascimento@outlook.com,200.193.237.27,device_kGA0wuqw,BR,"Rua Consolação 2109, Fortaleza, CE",BR,BR
+txn_00121,2025-02-25T10:11:55.000Z,card_T3i40Tyf,545301,4239,77.71,BRL,declined,otaviomendes@hotmail.com,186.214.78.79,device_FTcS0MU7,BR,"Av. São João 2132, São Paulo, SP",BR,BR
+txn_00122,2025-02-25T10:13:22.000Z,card_xZ74xpu7,516220,8930,158.03,BRL,pending,leticia.rodrigues34@gmail.com,177.38.116.65,device_rTbm42Xo,BR,"Av. Rebouças 554, Rio de Janeiro, RJ",BR,BR
+txn_00123,2025-02-25T10:13:45.000Z,card_dfR0gww4,535350,1183,67.87,BRL,declined,wagnerpinto@hotmail.com,200.193.81.231,device_XS3ZgEhu,BR,"Rua José Bonifácio 448, Campinas, SP",BR,BR
+txn_00124,2025-02-25T10:15:03.000Z,card_AiRupH9A,539478,5065,80.73,BRL,approved,gabriel_martins46@hotmail.com,186.214.31.3,device_bUSnuhRq,BR,"Rua Peixoto Gomide 2190, Florianópolis, SC",BR,BR
+txn_00125,2025-02-25T10:15:39.000Z,card_RVa7tnz1,402587,2212,218.12,BRL,approved,joao.monteiro55@gmail.com,179.108.106.160,device_5A82gH9g,BR,"Rua Pamplona 363, Florianópolis, SC",BR,BR
+txn_00126,2025-02-25T10:16:00.000Z,card_MfOZxfbT,405060,9788,327.05,BRL,approved,leonardo_almeida@yahoo.com.br,189.40.240.227,device_W9ix7eVv,BR,"Rua Bela Cintra 1200, Salvador, BA",BR,BR
+txn_00127,2025-02-25T10:17:48.000Z,card_IAwAIRaM,457632,4336,323.04,BRL,approved,mariagomes@gmail.com,179.108.17.92,device_H3qiSZTS,BR,"Rua Barão de Itapetininga 396, Florianópolis, SC",BR,BR
+txn_00128,2025-02-25T10:19:25.000Z,card_APQRe4hK,457632,5628,335.27,BRL,approved,wagnernunes@outlook.com,189.40.198.56,device_uQZgPAyO,BR,"Rua Haddock Lobo 1713, Belo Horizonte, MG",BR,BR
+txn_00129,2025-02-25T10:22:21.000Z,card_gTei5TiF,516220,8812,148.23,BRL,approved,daniel_costa@gmail.com,201.22.91.250,device_oaKwON5U,BR,"Rua Peixoto Gomide 865, Florianópolis, SC",BR,BR
+txn_00130,2025-02-25T10:23:27.000Z,card_OyOUJiXp,545301,9416,101.16,BRL,approved,joaosilva@uol.com.br,186.214.225.47,device_HTBMhBzX,BR,"Av. Ipiranga 115, Brasília, DF",BR,BR
+txn_00131,2025-02-25T10:25:24.000Z,card_CZ7lb392,545301,5853,319.22,BRL,approved,beatriz_lopes@uol.com.br,201.22.139.105,device_W4CqXY4g,BR,"Rua Haddock Lobo 1498, Recife, PE",BR,BR
+txn_00132,2025-02-25T10:25:43.000Z,card_xLclgkic,411111,8271,256.35,BRL,approved,gabrielapereira69@uol.com.br,187.55.59.253,device_mCE428Rf,BR,"Rua Bela Cintra 334, Rio de Janeiro, RJ",BR,BR
+txn_00133,2025-02-25T10:25:44.000Z,card_FogtK4HO,401135,7629,132.75,BRL,approved,rafael.mendes@yahoo.com.br,200.193.139.102,device_UK7Mx2YW,BR,"Av. Brigadeiro Faria Lima 1810, Fortaleza, CE",BR,BR
+txn_00134,2025-02-25T10:30:40.000Z,card_lHAxQjNC,535350,1845,61.48,BRL,approved,igor_teixeira@gmail.com,186.214.217.59,device_OtsbWzFh,BR,"Av. Brigadeiro Faria Lima 2186, Curitiba, PR",BR,BR
+txn_00135,2025-02-25T10:30:52.000Z,card_jfU6stpj,405060,4594,1496.92,BRL,approved,carolina.costa.vip@hotmail.com,187.55.61.4,device_KrFK3CA8,BR,"Av. Ipiranga 291, Florianópolis, SC",BR,BR
+txn_00136,2025-02-25T10:31:34.000Z,card_5iZWRhx2,457632,7460,255.69,BRL,approved,hugo.freitas@outlook.com,177.38.12.170,device_uQ0uriU7,BR,"Rua Haddock Lobo 83, Rio de Janeiro, RJ",BR,BR
+txn_00137,2025-02-25T10:32:14.368Z,card_2eVyUhhn,539942,5507,2.8,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",GB,BR
+txn_00138,2025-02-25T10:32:16.683Z,card_kH5YqKUo,676700,3979,3.86,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00139,2025-02-25T10:32:27.097Z,card_Qpu9o6gk,497010,8258,4.58,USD,approved,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00140,2025-02-25T10:32:41.627Z,card_LyCo9Qq0,520085,6998,1.79,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00141,2025-02-25T10:32:54.000Z,card_51LV2PV7,539478,2648,457.08,BRL,declined,fabionascimento14@uol.com.br,177.38.150.78,device_pwvhUUUz,BR,"Rua Haddock Lobo 395, São Paulo, SP",BR,BR
+txn_00142,2025-02-25T10:33:17.826Z,card_cmJ4HF4j,431940,5132,3.41,USD,approved,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00143,2025-02-25T10:33:22.494Z,card_CpesVPer,520085,9362,3.78,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",DE,BR
+txn_00144,2025-02-25T10:33:22.533Z,card_7H7UiBfo,497010,9253,3.34,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00145,2025-02-25T10:33:25.326Z,card_VjfAzXGp,520085,8718,3.41,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00146,2025-02-25T10:33:25.688Z,card_WSILcWaq,431940,3890,4.84,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00147,2025-02-25T10:33:44.332Z,card_VjfAzXGp,520085,8718,1.18,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00148,2025-02-25T10:33:51.776Z,card_S4iHkq0C,414734,2993,3.2,USD,approved,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00149,2025-02-25T10:33:53.607Z,card_07tDuvsH,414733,6285,4.15,USD,approved,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00150,2025-02-25T10:34:00.438Z,card_2eVyUhhn,539942,5507,2.18,USD,approved,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",GB,BR
+txn_00151,2025-02-25T10:34:01.154Z,card_hWSHWHjR,676700,5818,1.54,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00152,2025-02-25T10:34:02.596Z,card_Qpu9o6gk,497010,8258,3.78,USD,approved,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00153,2025-02-25T10:34:12.750Z,card_kH5YqKUo,676700,3979,2.11,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00154,2025-02-25T10:34:18.050Z,card_7H7UiBfo,497010,9253,2.48,USD,approved,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00155,2025-02-25T10:34:21.147Z,card_Qpu9o6gk,497010,8258,4.55,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00156,2025-02-25T10:34:21.829Z,card_kH5YqKUo,676700,3979,2.99,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00157,2025-02-25T10:34:44.269Z,card_07tDuvsH,414733,6285,3.84,USD,approved,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00158,2025-02-25T10:34:55.469Z,card_hWSHWHjR,676700,5818,3.82,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",DE,BR
+txn_00159,2025-02-25T10:35:10.286Z,card_2Tsdeizj,491761,4832,4.69,USD,approved,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00160,2025-02-25T10:35:11.000Z,card_oiJ0lefV,422942,5406,112.46,BRL,approved,bruno.teixeira@uol.com.br,186.214.235.203,device_SwGMulii,BR,"Av. Interlagos 1400, Santos, SP",BR,BR
+txn_00161,2025-02-25T10:35:16.872Z,card_WSILcWaq,431940,3890,2.9,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",DE,BR
+txn_00162,2025-02-25T10:35:28.484Z,card_CpesVPer,520085,9362,2.33,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00163,2025-02-25T10:35:31.170Z,card_cmJ4HF4j,431940,5132,4.58,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00164,2025-02-25T10:36:06.289Z,card_2Tsdeizj,491761,4832,4.87,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00165,2025-02-25T10:36:15.421Z,card_2Tsdeizj,491761,4832,2.13,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00166,2025-02-25T10:36:25.738Z,card_7H7UiBfo,497010,9253,2.28,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00167,2025-02-25T10:36:52.296Z,card_2eVyUhhn,539942,5507,2.32,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",GB,BR
+txn_00168,2025-02-25T10:36:53.477Z,card_cmJ4HF4j,431940,5132,3.25,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00169,2025-02-25T10:37:11.494Z,card_2Tsdeizj,491761,4832,3.44,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00170,2025-02-25T10:37:16.076Z,card_Qpu9o6gk,497010,8258,3.28,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00171,2025-02-25T10:37:20.649Z,card_CpesVPer,520085,9362,3.94,USD,approved,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00172,2025-02-25T10:37:27.230Z,card_VjfAzXGp,520085,8718,1.2,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00173,2025-02-25T10:37:37.603Z,card_07tDuvsH,414733,6285,3.99,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00174,2025-02-25T10:37:39.543Z,card_2eVyUhhn,539942,5507,4.5,USD,approved,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",GB,BR
+txn_00175,2025-02-25T10:37:49.662Z,card_S4iHkq0C,414734,2993,4.76,USD,approved,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00176,2025-02-25T10:37:54.334Z,card_07tDuvsH,414733,6285,1.76,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",FR,BR
+txn_00177,2025-02-25T10:37:58.587Z,card_Kns0bC6O,543820,3231,4.76,USD,approved,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00178,2025-02-25T10:38:00.505Z,card_S4iHkq0C,414734,2993,1.36,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00179,2025-02-25T10:38:05.304Z,card_S4iHkq0C,414734,2993,2.73,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00180,2025-02-25T10:38:11.157Z,card_WSILcWaq,431940,3890,2.32,USD,approved,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",DE,BR
+txn_00181,2025-02-25T10:38:13.791Z,card_WSILcWaq,431940,3890,1.72,USD,approved,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00182,2025-02-25T10:38:22.007Z,card_7H7UiBfo,497010,9253,2.25,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00183,2025-02-25T10:38:22.349Z,card_LyCo9Qq0,520085,6998,1.94,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00184,2025-02-25T10:38:32.431Z,card_Kns0bC6O,543820,3231,3.39,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00185,2025-02-25T10:38:36.075Z,card_hWSHWHjR,676700,5818,4.23,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00186,2025-02-25T10:38:39.242Z,card_kH5YqKUo,676700,3979,2.96,USD,approved,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00187,2025-02-25T10:38:55.499Z,card_Kns0bC6O,543820,3231,3.22,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00188,2025-02-25T10:39:01.000Z,card_4b18NaQG,543820,5017,198.21,BRL,approved,pierre.dupont@yahoo.fr,189.40.239.34,device_XTmdYEYo,BR,"Av. Paulista 323, Brasília, DF",FR,BR
+txn_00189,2025-02-25T10:39:06.575Z,card_CpesVPer,520085,9362,2.26,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"14 Admiralty Way, Lekki, Lagos",DE,BR
+txn_00190,2025-02-25T10:39:08.811Z,card_Kns0bC6O,543820,3231,1.7,USD,declined,test1@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00191,2025-02-25T10:39:16.836Z,card_FX5UiZpu,543820,1530,2.3,USD,declined,test4@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",FR,BR
+txn_00192,2025-02-25T10:39:26.113Z,card_FX5UiZpu,543820,1530,4.41,USD,declined,test5@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00193,2025-02-25T10:39:50.173Z,card_LyCo9Qq0,520085,6998,1.7,USD,declined,test3@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"27 Broad Street, Lagos Island, Lagos",DE,BR
+txn_00194,2025-02-25T10:39:57.324Z,card_FX5UiZpu,543820,1530,1.18,USD,declined,test2@tempmail.com,203.45.67.89,device_BOT_ALPHA,NG,"5 Ozumba Mbadiwe Ave, Victoria Island, Lagos",FR,BR
+txn_00195,2025-02-25T10:40:41.000Z,card_ret4T5dp,539478,5881,254.13,BRL,approved,leticia_pereira@terra.com.br,191.37.68.145,device_q9JKqELs,BR,"Rua Haddock Lobo 1017, Belo Horizonte, MG",BR,BR
+txn_00196,2025-02-25T10:41:08.000Z,card_RdUIyOEE,457632,9088,465.25,BRL,approved,guilherme_almeida@hotmail.com,177.38.62.135,device_d3yELyxS,BR,"Rua Oscar Freire 1452, Campinas, SP",BR,BR
+txn_00197,2025-02-25T10:41:12.000Z,card_bANCyH3w,539478,9506,387.91,BRL,declined,nelsonbarbosa@gmail.com,201.22.238.248,device_zH6hcGdN,BR,"Rua Barão de Itapetininga 1197, Porto Alegre, RS",BR,BR
+txn_00198,2025-02-25T10:41:33.000Z,card_YcAtWMXw,402587,6847,401.7,BRL,approved,larissa.melo@yahoo.com.br,189.40.228.227,device_W2V7TWgK,BR,"Rua José Bonifácio 1989, Curitiba, PR",BR,BR
+txn_00199,2025-02-25T10:41:39.000Z,card_hiRCDvac,422942,4641,196.28,BRL,approved,jorge.nunes83@hotmail.com,191.37.203.35,device_tXsIdy5B,BR,"Av. Interlagos 105, Fortaleza, CE",BR,BR
+txn_00200,2025-02-25T10:41:53.000Z,card_1CyZ4HWr,535350,8956,389.42,BRL,approved,hugo.costa82@outlook.com,187.55.168.62,device_WtOmbUf6,BR,"Rua Barão de Itapetininga 131, Florianópolis, SC",BR,BR
+txn_00201,2025-02-25T10:42:38.000Z,card_NNWwX8Qb,411111,3745,58,BRL,approved,lucaslopes@hotmail.com,201.22.197.184,device_PN470D1T,BR,"Av. Rebouças 1670, Belo Horizonte, MG",BR,BR
+txn_00202,2025-02-25T10:43:58.000Z,card_7fVkPSvH,535350,6317,308.41,BRL,approved,jorgemonteiro@outlook.com,177.38.16.54,device_Qv3DRKPI,BR,"Rua Augusta 742, Florianópolis, SC",BR,BR
+txn_00203,2025-02-25T10:45:18.000Z,card_p6bW0LOt,516220,7240,454.92,BRL,approved,joao.pereira89@terra.com.br,191.37.63.245,device_tRjtz3Aq,BR,"Rua Peixoto Gomide 512, Brasília, DF",BR,BR
+txn_00204,2025-02-25T10:46:25.000Z,card_SZFqc8fi,422942,3429,491.82,BRL,approved,larissasilva@hotmail.com,186.214.189.136,device_UuFtP0KD,BR,"Av. Rebouças 2143, São Paulo, SP",BR,BR
+txn_00205,2025-02-25T10:47:31.000Z,card_SmxXAEjw,411111,1994,329.11,BRL,approved,carlosalmeida@hotmail.com,191.37.253.142,device_e2uSCTxX,BR,"Av. São João 246, Brasília, DF",BR,BR
+txn_00206,2025-02-25T10:48:37.000Z,card_gi4FCEbN,422942,4467,407.03,BRL,approved,juliana_melo@uol.com.br,186.214.129.50,device_FhWmtDTi,BR,"Rua José Bonifácio 2274, Florianópolis, SC",BR,BR
+txn_00207,2025-02-25T10:48:44.000Z,card_Sc8lQm8L,545301,4864,207.88,BRL,approved,ana_martins87@uol.com.br,189.40.21.98,device_akbxMIUE,BR,"Rua Oscar Freire 2447, Florianópolis, SC",BR,BR
+txn_00208,2025-02-25T10:48:49.000Z,card_jxmKapp4,401135,6561,80.69,BRL,declined,quickbuy_anon@protonmail.com,191.37.88.152,device_dCu8SGup,BR,"Av. Santo Amaro 2044, Salvador, BA",BR,BR
+txn_00209,2025-02-25T10:49:36.000Z,card_YS6S2jdf,545301,4006,235.14,BRL,approved,gabriela_carvalho82@yahoo.com.br,189.40.84.87,device_QsxbhHSk,BR,"Av. Interlagos 2226, Fortaleza, CE",BR,BR
+txn_00210,2025-02-25T10:49:40.000Z,card_MkEEQTWQ,545301,2138,215.13,BRL,approved,carlos.rodrigues@gmail.com,201.22.88.30,device_zbMeSh1u,BR,"Rua Bela Cintra 943, Santos, SP",BR,BR
+txn_00211,2025-02-25T10:50:34.000Z,card_2Qr3p4nk,402587,4478,202.84,BRL,approved,otavio_monteiro@yahoo.com.br,179.108.64.75,device_ePDTpp1c,BR,"Rua Pamplona 674, Recife, PE",BR,BR
+txn_00212,2025-02-25T10:50:49.000Z,card_LU1VnVL4,516220,5219,373.39,BRL,pending,marcos_almeida95@uol.com.br,179.108.155.92,device_ktGjrtwr,BR,"Av. Paulista 1041, Campinas, SP",BR,BR
+txn_00213,2025-02-25T10:51:33.000Z,card_rkfDfuzS,457632,6305,443.81,BRL,approved,rafaelnascimento@outlook.com,187.55.107.241,device_kMdZEZbL,BR,"Rua Bela Cintra 2224, Salvador, BA",BR,BR
+txn_00214,2025-02-25T10:54:51.000Z,card_vldJtQdO,545301,6184,184.69,BRL,approved,beatriz.nunes@uol.com.br,186.214.82.18,device_QuF1GGS7,BR,"Av. Rebouças 1709, Curitiba, PR",BR,BR
+txn_00215,2025-02-25T10:55:08.000Z,card_X5YWHSGY,402587,9244,186.05,BRL,approved,guilherme_santos@yahoo.com.br,179.108.62.251,device_qBXn4HYs,BR,"Rua Barão de Itapetininga 1849, Curitiba, PR",BR,BR
+txn_00216,2025-02-25T10:58:15.000Z,card_faTJMexO,402587,4719,26.57,BRL,approved,rafaelmelo72@terra.com.br,177.38.123.53,device_1PmKWQ2E,BR,"Rua Barão de Itapetininga 2252, Campinas, SP",BR,BR
+txn_00217,2025-02-25T10:58:33.000Z,card_JmGonQaa,516220,8444,312.29,BRL,approved,otavio_teixeira@outlook.com,186.214.215.51,device_uuoHN0Ro,BR,"Rua José Bonifácio 974, Florianópolis, SC",BR,BR
+txn_00218,2025-02-25T11:04:03.000Z,card_cEc61AV8,535350,9635,254.53,BRL,approved,jorge_vieira@hotmail.com,200.193.10.194,device_eM1AFGPF,BR,"Rua Barão de Itapetininga 919, Santos, SP",BR,BR
+txn_00219,2025-02-25T11:06:42.000Z,card_SZFqc8fi,422942,3429,165.08,BRL,declined,larissasilva@hotmail.com,186.214.189.136,device_UuFtP0KD,BR,"Av. Rebouças 2143, São Paulo, SP",BR,BR
+txn_00220,2025-02-25T11:12:47.000Z,card_fkxf7SiU,516220,6879,100.9,BRL,approved,larissa.lopes50@uol.com.br,179.108.37.4,device_Pyw0TVXa,BR,"Rua Oscar Freire 774, Florianópolis, SC",BR,BR
+txn_00221,2025-02-25T11:16:38.000Z,card_xDpZNfCm,405060,7660,454.08,BRL,approved,guilhermenascimento@hotmail.com,177.38.32.252,device_KGfErqZ5,BR,"Av. Brigadeiro Faria Lima 454, Florianópolis, SC",BR,BR
+txn_00222,2025-02-25T11:16:40.000Z,card_kWO01XLm,422942,2875,249.35,BRL,approved,juliana_lima15@gmail.com,187.55.20.168,device_eofM5lgk,BR,"Av. São João 423, Brasília, DF",BR,BR
+txn_00223,2025-02-25T11:17:56.000Z,card_UFqoQnhO,402587,2995,177.28,BRL,approved,otavio.moreira@yahoo.com.br,189.40.175.55,device_GUsJgyVi,BR,"Rua Voluntários da Pátria 2019, Belo Horizonte, MG",BR,BR
+txn_00224,2025-02-25T11:24:54.000Z,card_z2Vs5GvX,457632,3168,307.56,BRL,approved,fabiooliveira@hotmail.com,177.38.11.119,device_6Ythhvuz,BR,"Rua Augusta 1524, Campinas, SP",BR,BR
+txn_00225,2025-02-25T11:31:22.000Z,card_jxmKapp4,401135,6561,184.47,BRL,approved,quickbuy_anon@protonmail.com,191.37.88.152,device_dCu8SGup,BR,"Av. São João 962, Rio de Janeiro, RJ",BR,BR
+txn_00226,2025-02-25T11:35:52.000Z,card_SvIBGoVS,411111,5699,80.19,BRL,approved,juliana_cardoso@yahoo.com.br,191.37.146.183,device_buZquA8R,BR,"Av. Brigadeiro Faria Lima 110, Curitiba, PR",BR,BR
+txn_00227,2025-02-25T11:39:43.000Z,card_Samo0T4n,457632,9352,359.47,BRL,approved,jorge.almeida67@outlook.com,187.55.15.202,device_d7qoY0A0,BR,"Av. Interlagos 2050, Belo Horizonte, MG",BR,BR
+txn_00228,2025-02-25T11:47:46.000Z,card_pQ0wkmzf,539478,3946,135.11,BRL,pending,mariafreitas@yahoo.com.br,179.108.117.182,device_vlBHHDek,BR,"Av. Interlagos 970, São Paulo, SP",BR,BR
+txn_00229,2025-02-25T11:49:02.000Z,card_PMsVbp0j,539478,6511,411.09,BRL,pending,beatriz.nascimento@outlook.com,200.193.116.30,device_oWlt426M,BR,"Rua Barão de Itapetininga 864, Rio de Janeiro, RJ",BR,BR
+txn_00230,2025-02-25T12:03:06.000Z,card_XTeTJNhO,545301,4202,448.18,BRL,approved,thiago_souza@uol.com.br,179.108.165.78,device_HuF621RK,BR,"Av. Brigadeiro Faria Lima 1355, Campinas, SP",BR,BR
+txn_00231,2025-02-25T12:10:59.000Z,card_VXeSUTHs,401135,3950,116.65,BRL,approved,pedro_santos43@outlook.com,201.22.249.150,device_rE5Xsngj,BR,"Av. Brigadeiro Faria Lima 1879, Rio de Janeiro, RJ",BR,BR
+txn_00232,2025-02-25T12:15:02.000Z,card_xDpZNfCm,405060,7660,244.99,BRL,approved,guilhermenascimento@hotmail.com,177.38.32.252,device_KGfErqZ5,BR,"Av. Brigadeiro Faria Lima 454, Florianópolis, SC",BR,BR
+txn_00233,2025-02-25T12:18:06.000Z,card_dfR0gww4,535350,1183,58.58,BRL,approved,wagnerpinto@hotmail.com,200.193.81.231,device_XS3ZgEhu,BR,"Rua José Bonifácio 448, Campinas, SP",BR,BR
+txn_00234,2025-02-25T12:21:03.000Z,card_rclMFhKf,422942,9119,47.85,BRL,approved,camila.martins@hotmail.com,189.40.244.241,device_FNilfdeA,BR,"Rua Haddock Lobo 1782, Porto Alegre, RS",BR,BR
+txn_00235,2025-02-25T12:21:39.000Z,card_3RhpvmB3,475129,5059,273.62,BRL,approved,emily.watson88@outlook.com,191.37.186.113,device_uhdWXgsH,BR,"Rua Pamplona 1379, Florianópolis, SC",GB,BR
+txn_00236,2025-02-25T12:22:38.000Z,card_fqJKYc1D,545301,1006,182.95,BRL,approved,daniel_almeida@terra.com.br,189.40.223.186,device_nr9FVbDO,BR,"Rua Vergueiro 2320, Fortaleza, CE",BR,BR
+txn_00237,2025-02-25T12:38:10.000Z,card_0xWzpw8W,411111,2294,79.62,BRL,approved,vinicius_vieira@outlook.com,201.22.118.17,device_yE2TJcco,BR,"Rua da Mooca 1347, Salvador, BA",BR,BR
+txn_00238,2025-02-25T12:38:17.000Z,card_fPiN8ABU,516220,2236,179.69,BRL,approved,ana.ramos@hotmail.com,191.37.218.36,device_iPyCNmBh,BR,"Rua Peixoto Gomide 1434, Curitiba, PR",BR,BR
+txn_00239,2025-02-25T12:39:15.000Z,card_6a6WKvet,545301,7967,158.13,BRL,approved,otavio_silva@uol.com.br,179.108.62.111,device_AikRVSBt,BR,"Rua XV de Novembro 501, Belo Horizonte, MG",BR,BR
+txn_00240,2025-02-25T12:42:30.000Z,card_EVQAyhAJ,411111,1669,154.13,BRL,approved,vinicius_moreira@outlook.com,187.55.70.241,device_vy3iJXmz,BR,"Rua Consolação 2001, Florianópolis, SC",BR,BR
+txn_00241,2025-02-25T12:43:10.000Z,card_XpbenUxo,457632,7116,193.73,BRL,approved,wagner.melo57@uol.com.br,191.37.36.30,device_zaAnEOOf,BR,"Rua Haddock Lobo 198, São Paulo, SP",BR,BR
+txn_00242,2025-02-25T12:44:33.000Z,card_k0DBGKWw,539478,6270,263.43,BRL,approved,fabio_araujo@gmail.com,186.214.205.195,device_Cu9sEEw0,BR,"Rua Consolação 622, Campinas, SP",BR,BR
+txn_00243,2025-02-25T12:47:44.000Z,card_VXeSUTHs,401135,3950,387.96,BRL,approved,pedro_santos43@outlook.com,201.22.249.150,device_rE5Xsngj,BR,"Av. Brigadeiro Faria Lima 1879, Rio de Janeiro, RJ",BR,BR
+txn_00244,2025-02-25T13:00:57.000Z,card_BKEGkfj0,402587,1248,222.88,BRL,declined,wagner.santos@hotmail.com,177.38.168.14,device_ogJwRM1A,BR,"Av. Interlagos 214, Florianópolis, SC",BR,BR
+txn_00245,2025-02-25T13:07:20.000Z,card_JSmF4PQI,535350,9713,322.84,BRL,approved,beatriz.teixeira@uol.com.br,187.55.246.202,device_JJLMhjPm,BR,"Rua Haddock Lobo 1793, Santos, SP",BR,BR
+txn_00246,2025-02-25T13:14:57.000Z,card_ZAlZuatH,405060,2629,85.78,BRL,approved,thiagocorreia@outlook.com,191.37.167.235,device_Twwij7eX,BR,"Rua Voluntários da Pátria 1214, Brasília, DF",BR,BR
+txn_00247,2025-02-25T13:15:28.000Z,card_vldJtQdO,545301,6184,462.83,BRL,approved,beatriz.nunes@uol.com.br,186.214.82.18,device_QuF1GGS7,BR,"Av. Rebouças 1709, Curitiba, PR",BR,BR
+txn_00248,2025-02-25T13:15:36.000Z,card_vleR04nP,402587,2102,87.77,BRL,approved,juliana.ramos14@gmail.com,189.40.139.29,device_P5nZgZQm,BR,"Rua Barão de Itapetininga 1589, Rio de Janeiro, RJ",BR,BR
+txn_00249,2025-02-25T13:17:39.000Z,card_tAiD8GuA,535350,5255,331.54,BRL,approved,andre.lima@uol.com.br,177.38.15.57,device_b0aAaOzn,BR,"Av. Paulista 1516, Campinas, SP",BR,BR
+txn_00250,2025-02-25T13:19:28.000Z,card_bmsb6IMw,401135,6388,92.92,BRL,approved,wagnersantos@hotmail.com,201.22.122.37,device_JXVhI7tT,BR,"Av. Ipiranga 178, Brasília, DF",BR,BR
+txn_00251,2025-02-25T13:29:04.000Z,card_cmgGWGsk,539478,4497,157.09,BRL,approved,ivanlima@outlook.com,177.38.10.207,device_B8CfMmew,BR,"Av. Rebouças 1836, Recife, PE",BR,BR
+txn_00252,2025-02-25T13:33:21.000Z,card_3RhpvmB3,475129,5059,149.82,BRL,approved,emily.watson88@outlook.com,191.37.186.113,device_uhdWXgsH,BR,"Rua Consolação 1013, Brasília, DF",GB,BR
+txn_00253,2025-02-25T13:33:29.000Z,card_KgBKvCMT,457632,9337,44.74,BRL,approved,jorge_oliveira@gmail.com,189.40.193.42,device_pEm3jnSd,BR,"Rua Consolação 2321, Fortaleza, CE",BR,BR
+txn_00254,2025-02-25T13:37:35.000Z,card_hcLMQ4Bj,405060,4808,339.66,BRL,approved,juliana_melo@outlook.com,186.214.147.197,device_XLBYwalB,BR,"Rua da Mooca 1830, Campinas, SP",BR,BR
+txn_00255,2025-02-25T13:38:50.000Z,card_hcLMQ4Bj,405060,4808,111.48,BRL,approved,juliana_melo@outlook.com,186.214.147.197,device_XLBYwalB,BR,"Rua da Mooca 1830, Campinas, SP",BR,BR
+txn_00256,2025-02-25T13:41:22.000Z,card_bRefWyef,402587,4060,164.45,BRL,approved,wagnerbarbosa47@yahoo.com.br,191.37.102.146,device_mWrRMwl4,BR,"Av. Ipiranga 2041, Santos, SP",BR,BR
+txn_00257,2025-02-25T13:42:27.000Z,card_HwGRzQlg,422942,9248,307.7,BRL,approved,igor.nunes@uol.com.br,191.37.164.187,device_YV4LHpBG,BR,"Rua Voluntários da Pátria 1686, Rio de Janeiro, RJ",BR,BR
+txn_00258,2025-02-25T13:43:48.000Z,card_bmsb6IMw,401135,6388,485.25,BRL,approved,wagnersantos@hotmail.com,201.22.122.37,device_JXVhI7tT,BR,"Av. Ipiranga 178, Brasília, DF",BR,BR
+txn_00259,2025-02-25T13:43:56.000Z,card_XoCScyk3,457632,3340,382.63,BRL,approved,fabiolima24@yahoo.com.br,179.108.113.133,device_oDEMsICO,BR,"Rua José Bonifácio 2379, Curitiba, PR",BR,BR
+txn_00260,2025-02-25T13:52:18.000Z,card_zirSw5V5,402587,6094,209.63,BRL,approved,felipe.gomes@gmail.com,179.108.11.141,device_5P5qgwRU,BR,"Rua Voluntários da Pátria 78, Salvador, BA",BR,BR
+txn_00261,2025-02-25T13:53:28.000Z,card_bYfvbDuj,411111,8253,73.87,BRL,approved,leonardo.pereira@hotmail.com,179.108.202.196,device_ArSmLpIP,BR,"Av. Paulista 2087, São Paulo, SP",BR,BR
+txn_00262,2025-02-25T13:56:24.000Z,card_y9PuEQ9B,545301,9457,121.84,BRL,approved,diegopereira@uol.com.br,200.193.96.104,device_N4lIXFPO,BR,"Rua Barão de Itapetininga 2206, Brasília, DF",BR,BR
+txn_00263,2025-02-25T13:56:56.000Z,card_6nDic20R,411111,2040,198.77,BRL,approved,diego_teixeira39@gmail.com,200.193.55.99,device_hpeCWZ8q,BR,"Rua Pamplona 1898, Santos, SP",BR,BR
+txn_00264,2025-02-25T13:57:23.000Z,card_ZnBghWmH,539478,7327,119.18,BRL,approved,marcos_cardoso3@yahoo.com.br,191.37.222.244,device_ZwJMKQWO,BR,"Av. Santo Amaro 659, Curitiba, PR",BR,BR
+txn_00265,2025-02-25T13:58:20.000Z,card_XpbenUxo,457632,7116,321.61,BRL,pending,wagner.melo57@uol.com.br,191.37.36.30,device_zaAnEOOf,BR,"Rua Haddock Lobo 198, São Paulo, SP",BR,BR
+txn_00266,2025-02-25T14:01:00.000Z,card_K48tZ93h,457632,3861,346.44,BRL,approved,marcosgomes50@yahoo.com.br,187.55.173.217,device_ZM5ULuip,BR,"Rua Voluntários da Pátria 1930, São Paulo, SP",BR,BR
+txn_00267,2025-02-25T14:01:44.000Z,card_NRAshOjo,402587,2245,472.09,BRL,approved,maria_cardoso@terra.com.br,187.55.121.144,device_vHpEK5iO,BR,"Rua Pamplona 2033, São Paulo, SP",BR,BR
+txn_00268,2025-02-25T14:01:58.000Z,card_eeZCEhF0,539478,7379,221.56,BRL,approved,felipe_oliveira@gmail.com,189.40.26.222,device_nDG1EFYV,BR,"Rua Oscar Freire 2086, Brasília, DF",BR,BR
+txn_00269,2025-02-25T14:02:35.000Z,card_cmgGWGsk,539478,4497,369.58,BRL,declined,ivanlima@outlook.com,177.38.10.207,device_B8CfMmew,BR,"Av. Rebouças 1836, Recife, PE",BR,BR
+txn_00270,2025-02-25T14:07:36.000Z,card_ogxJ71D2,457632,3619,94,BRL,approved,daniel_oliveira@outlook.com,177.38.109.7,device_SQGCyP3J,BR,"Rua Oscar Freire 123, Brasília, DF",BR,BR
+txn_00271,2025-02-25T14:07:44.000Z,card_ktIyEyPW,422942,3250,244.85,BRL,declined,marcos_carvalho90@terra.com.br,201.22.54.119,device_vra4fHKy,BR,"Rua Consolação 597, Campinas, SP",BR,BR
+txn_00272,2025-02-25T14:08:42.000Z,card_LSNGcrrh,545301,4902,143.91,BRL,approved,eduardo_souza@outlook.com,179.108.210.5,device_1XFuOxge,BR,"Av. Santo Amaro 2256, Porto Alegre, RS",BR,BR
+txn_00273,2025-02-25T14:10:28.000Z,card_JAc3hRq5,539478,8353,446.87,BRL,approved,mariasantos@gmail.com,177.38.213.214,device_rQHbWYOm,BR,"Rua Voluntários da Pátria 656, São Paulo, SP",BR,BR
+txn_00274,2025-02-25T14:12:02.000Z,card_rRtyDADG,457632,1466,115.39,BRL,approved,gabriel.pereira7@gmail.com,177.38.248.89,device_ELF58mUy,BR,"Av. Paulista 1712, Fortaleza, CE",BR,BR
+txn_00275,2025-02-25T14:13:17.000Z,card_tDrwyDGO,402587,5581,497.44,BRL,approved,marcos_rodrigues@outlook.com,186.214.22.220,device_ukzdoORV,BR,"Rua Consolação 1696, Fortaleza, CE",BR,BR
+txn_00276,2025-02-25T14:15:52.484Z,card_GHcnjuOk,422203,4231,3.35,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00277,2025-02-25T14:15:58.575Z,card_A2291Hsv,530125,1951,4.51,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00278,2025-02-25T14:16:11.213Z,card_7Xa6zRgh,401200,5919,3.42,USD,pending,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00279,2025-02-25T14:16:23.000Z,card_6nDic20R,411111,2040,405.47,BRL,approved,diego_teixeira39@gmail.com,200.193.55.99,device_hpeCWZ8q,BR,"Rua Pamplona 1898, Santos, SP",BR,BR
+txn_00280,2025-02-25T14:16:27.593Z,card_7Xa6zRgh,401200,5919,2.53,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00281,2025-02-25T14:17:18.148Z,card_5ChPYU2A,401200,9783,3.26,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00282,2025-02-25T14:17:23.240Z,card_Z2vt4EdV,453211,6767,2.96,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00283,2025-02-25T14:18:01.745Z,card_5ChPYU2A,401200,9783,2.73,USD,pending,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00284,2025-02-25T14:18:46.625Z,card_Z2vt4EdV,453211,6767,2.79,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00285,2025-02-25T14:18:50.000Z,card_lHAxQjNC,535350,1845,491.05,BRL,approved,igor_teixeira@gmail.com,186.214.217.59,device_OtsbWzFh,BR,"Av. Brigadeiro Faria Lima 2186, Curitiba, PR",BR,BR
+txn_00286,2025-02-25T14:18:54.973Z,card_JR6AfkBD,601100,9054,4.17,USD,pending,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00287,2025-02-25T14:19:02.646Z,card_A2291Hsv,530125,1951,4.92,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00288,2025-02-25T14:19:21.400Z,card_JqicIOWK,519456,4993,2.2,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00289,2025-02-25T14:19:35.000Z,card_s9rucVG8,405060,8663,125.73,BRL,approved,pedro_lopes@terra.com.br,200.193.100.224,device_Hf9lSX3k,BR,"Rua Oscar Freire 1875, São Paulo, SP",BR,BR
+txn_00290,2025-02-25T14:19:47.819Z,card_GHcnjuOk,422203,4231,2.2,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00291,2025-02-25T14:19:52.313Z,card_JR6AfkBD,601100,9054,4.1,USD,pending,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00292,2025-02-25T14:20:42.200Z,card_GHcnjuOk,422203,4231,2.49,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00293,2025-02-25T14:20:51.000Z,card_9raXA7g6,401135,9150,30.86,BRL,approved,eduardomonteiro@gmail.com,186.214.147.140,device_hNvkb6U2,BR,"Rua Consolação 53, São Paulo, SP",BR,BR
+txn_00294,2025-02-25T14:21:25.798Z,card_Z2vt4EdV,453211,6767,2.07,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00295,2025-02-25T14:21:32.879Z,card_JqicIOWK,519456,4993,3.14,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00296,2025-02-25T14:21:38.000Z,card_buhYqGv6,545301,4920,246.95,BRL,approved,joaogomes72@outlook.com,177.38.107.12,device_nEMWAQvX,BR,"Rua Haddock Lobo 637, Campinas, SP",BR,BR
+txn_00297,2025-02-25T14:22:12.000Z,card_TW7egGMD,516220,4354,34.16,BRL,approved,leticiavieira32@yahoo.com.br,189.40.70.152,device_ETTERmC0,BR,"Rua Vergueiro 1422, Campinas, SP",BR,BR
+txn_00298,2025-02-25T14:23:42.395Z,card_NK367tsi,530125,3401,4.7,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00299,2025-02-25T14:24:18.834Z,card_A2291Hsv,530125,1951,2.11,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00300,2025-02-25T14:24:36.096Z,card_7Xa6zRgh,401200,5919,4.85,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00301,2025-02-25T14:25:33.857Z,card_JR6AfkBD,601100,9054,3.56,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00302,2025-02-25T14:25:36.972Z,card_Z2vt4EdV,453211,6767,4.98,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00303,2025-02-25T14:26:10.634Z,card_qW9H3XPx,601100,6959,4.09,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00304,2025-02-25T14:26:40.698Z,card_NK367tsi,530125,3401,3.87,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00305,2025-02-25T14:26:48.771Z,card_A2291Hsv,530125,1951,2.28,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00306,2025-02-25T14:26:56.297Z,card_qW9H3XPx,601100,6959,2.22,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00307,2025-02-25T14:27:37.000Z,card_AiRupH9A,539478,5065,95.98,BRL,approved,gabriel_martins46@hotmail.com,186.214.31.3,device_bUSnuhRq,BR,"Rua Peixoto Gomide 2190, Florianópolis, SC",BR,BR
+txn_00308,2025-02-25T14:27:42.991Z,card_5ChPYU2A,401200,9783,3.3,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00309,2025-02-25T14:27:49.000Z,card_UdycNMj8,411111,3364,87.39,BRL,approved,throwaway_shop@tutanota.com,187.55.178.15,device_Bg4hGqyf,BR,"Rua José Bonifácio 2160, Fortaleza, CE",BR,BR
+txn_00310,2025-02-25T14:28:03.509Z,card_NK367tsi,530125,3401,4.05,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00311,2025-02-25T14:28:23.090Z,card_GHcnjuOk,422203,4231,4.1,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00312,2025-02-25T14:28:48.721Z,card_qW9H3XPx,601100,6959,2.58,USD,pending,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00313,2025-02-25T14:29:25.161Z,card_JqicIOWK,519456,4993,2.66,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00314,2025-02-25T14:30:02.244Z,card_A2291Hsv,530125,1951,118.08,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00315,2025-02-25T14:30:06.527Z,card_GHcnjuOk,422203,4231,109.03,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00316,2025-02-25T14:30:38.228Z,card_qW9H3XPx,601100,6959,66.92,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00317,2025-02-25T14:30:53.767Z,card_qW9H3XPx,601100,6959,54.78,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00318,2025-02-25T14:30:57.000Z,card_VdZpugM2,405060,2662,369.29,BRL,approved,matheus_cardoso50@yahoo.com.br,189.40.158.198,device_qjv1GS3D,BR,"Rua Bela Cintra 1365, São Paulo, SP",BR,BR
+txn_00319,2025-02-25T14:31:29.000Z,card_NRAshOjo,402587,2245,100.67,BRL,approved,maria_cardoso@terra.com.br,187.55.121.144,device_vHpEK5iO,BR,"Rua Pamplona 2033, São Paulo, SP",BR,BR
+txn_00320,2025-02-25T14:31:29.861Z,card_A2291Hsv,530125,1951,79.58,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00321,2025-02-25T14:32:26.232Z,card_GHcnjuOk,422203,4231,56.91,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00322,2025-02-25T14:32:31.985Z,card_GHcnjuOk,422203,4231,90.28,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00323,2025-02-25T14:32:46.000Z,card_JPqJKQ4Q,535350,7442,373.11,BRL,approved,igor_ramos55@yahoo.com.br,201.22.190.20,device_Ye68qyeo,BR,"Rua Voluntários da Pátria 809, São Paulo, SP",BR,BR
+txn_00324,2025-02-25T14:33:21.521Z,card_qW9H3XPx,601100,6959,78.89,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00325,2025-02-25T14:35:16.893Z,card_GHcnjuOk,422203,4231,105.52,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00326,2025-02-25T14:35:23.771Z,card_A2291Hsv,530125,1951,106.15,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00327,2025-02-25T14:35:26.385Z,card_A2291Hsv,530125,1951,96.58,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.91,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00328,2025-02-25T14:36:17.000Z,card_wrqxeUfo,401135,1546,444.91,BRL,approved,lucas_gomes@terra.com.br,186.214.253.209,device_BqDqGiHu,BR,"Rua Consolação 1121, Belo Horizonte, MG",BR,BR
+txn_00329,2025-02-25T14:38:20.906Z,card_qW9H3XPx,601100,6959,149.48,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00330,2025-02-25T14:38:26.661Z,card_GHcnjuOk,422203,4231,142.34,USD,declined,sarah.martinez.shop@gmail.com,45.33.128.42,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00331,2025-02-25T14:38:51.652Z,card_A2291Hsv,530125,1951,143.3,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00332,2025-02-25T14:38:56.000Z,card_HaIAHLeu,457632,3795,361.87,BRL,declined,jorge.pinto@terra.com.br,186.214.43.233,device_dH5wvKZf,BR,"Av. Santo Amaro 2258, Campinas, SP",BR,BR
+txn_00333,2025-02-25T14:39:28.000Z,card_EJ8dbsYz,422942,3103,173.47,BRL,approved,gabriela_rodrigues@terra.com.br,201.22.229.192,device_txLpAqS5,BR,"Rua Barão de Itapetininga 80, Salvador, BA",BR,BR
+txn_00334,2025-02-25T14:39:52.000Z,card_jEv7KE8f,545301,5357,141.43,BRL,approved,guilherme_gomes@yahoo.com.br,179.108.127.178,device_9ym3z2PX,BR,"Rua Peixoto Gomide 830, Florianópolis, SC",BR,BR
+txn_00335,2025-02-25T14:39:58.806Z,card_qW9H3XPx,601100,6959,72.94,USD,approved,sarah.martinez.shop@gmail.com,45.33.128.17,device_SHADOW_9,BR,"Rua das Flores 123, São Paulo, SP",US,BR
+txn_00336,2025-02-25T14:39:59.000Z,card_51LV2PV7,539478,2648,460.27,BRL,approved,fabionascimento14@uol.com.br,177.38.150.78,device_pwvhUUUz,BR,"Rua Haddock Lobo 395, São Paulo, SP",BR,BR
+txn_00337,2025-02-25T14:44:46.000Z,card_TyvBGv4G,545301,4604,222.69,BRL,approved,camilafreitas@hotmail.com,187.55.245.191,device_ZEwUjlwk,BR,"Rua Augusta 1942, Porto Alegre, RS",BR,BR
+txn_00338,2025-02-25T14:50:44.000Z,card_PZUi8yUX,356600,2280,132.73,BRL,approved,yuki.tanaka.travel@gmail.com,179.108.45.107,device_P0Tk3udv,BR,"Av. Santo Amaro 1873, Brasília, DF",JP,BR
+txn_00339,2025-02-25T14:50:47.000Z,card_LaT64Kzk,545301,3052,74.94,BRL,approved,jorge.pereira82@hotmail.com,201.22.49.84,device_QpuANeAT,BR,"Rua Haddock Lobo 339, Porto Alegre, RS",BR,BR
+txn_00340,2025-02-25T14:50:55.000Z,card_ZnBghWmH,539478,7327,238.81,BRL,approved,marcos_cardoso3@yahoo.com.br,191.37.222.244,device_ZwJMKQWO,BR,"Av. Santo Amaro 659, Curitiba, PR",BR,BR
+txn_00341,2025-02-25T14:52:35.000Z,card_r2wfmU43,539478,1709,200.68,BRL,approved,lucas_ramos5@gmail.com,179.108.37.83,device_gDSROrfZ,BR,"Rua Augusta 495, Belo Horizonte, MG",BR,BR
+txn_00342,2025-02-25T14:53:00.000Z,card_K48tZ93h,457632,3861,253.52,BRL,approved,marcosgomes50@yahoo.com.br,187.55.173.217,device_ZM5ULuip,BR,"Rua Voluntários da Pátria 1930, São Paulo, SP",BR,BR
+txn_00343,2025-02-25T14:54:01.000Z,card_oxIKL7yd,401135,1405,46.86,BRL,approved,pedro_nascimento@outlook.com,200.193.20.13,device_q5ZUIoAe,BR,"Rua da Mooca 102, Recife, PE",BR,BR
+txn_00344,2025-02-25T14:56:37.000Z,card_UvZxUOoY,411111,8590,289.78,BRL,approved,pedro_lopes@gmail.com,200.193.127.96,device_RbjyLEbX,BR,"Av. Rebouças 1124, Porto Alegre, RS",BR,BR
+txn_00345,2025-02-25T14:59:06.000Z,card_faTJMexO,402587,4719,497.21,BRL,declined,rafaelmelo72@terra.com.br,177.38.123.53,device_1PmKWQ2E,BR,"Rua Barão de Itapetininga 2252, Campinas, SP",BR,BR
+txn_00346,2025-02-25T15:00:06.000Z,card_morypWdE,422942,6171,468.18,BRL,approved,gustavo.nunes@terra.com.br,201.22.3.137,device_nO6KRRSU,BR,"Rua Peixoto Gomide 2451, Brasília, DF",BR,BR
+txn_00347,2025-02-25T15:02:37.997Z,card_gznE7LcA,400012,9922,15.09,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.47,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00348,2025-02-25T15:03:57.000Z,card_3O5jrqXe,539478,7253,456.8,BRL,approved,matheus_mendes@outlook.com,201.22.1.191,device_b82F1ONv,BR,"Av. Interlagos 1116, Salvador, BA",BR,BR
+txn_00349,2025-02-25T15:05:00.000Z,card_HwGRzQlg,422942,9248,182.31,BRL,approved,igor.nunes@uol.com.br,191.37.164.187,device_YV4LHpBG,BR,"Rua Voluntários da Pátria 1686, Rio de Janeiro, RJ",BR,BR
+txn_00350,2025-02-25T15:05:04.599Z,card_EbRWg7t8,676700,3787,37.96,BRL,declined,loja.favorita.sp@yahoo.com.br,192.168.50.20,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",DE,BR
+txn_00351,2025-02-25T15:08:04.000Z,card_tDrwyDGO,402587,5581,223.69,BRL,approved,marcos_rodrigues@outlook.com,186.214.22.220,device_ukzdoORV,BR,"Rua Consolação 1696, Fortaleza, CE",BR,BR
+txn_00352,2025-02-25T15:09:27.000Z,card_Uqc5W6Vs,457632,6641,64.26,BRL,approved,bruno.teixeira@gmail.com,200.193.192.137,device_XPQeKTRK,BR,"Av. Paulista 249, Florianópolis, SC",BR,BR
+txn_00353,2025-02-25T15:10:13.468Z,card_2YVGiEcm,539942,2267,36.86,BRL,declined,super.deals.2025@gmail.com,192.168.50.39,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00354,2025-02-25T15:10:50.000Z,card_xHVYxwjI,539478,6106,74.42,BRL,approved,marcos.araujo@terra.com.br,201.22.168.171,device_ywJ3DVFl,BR,"Rua José Bonifácio 1881, Recife, PE",BR,BR
+txn_00355,2025-02-25T15:13:03.000Z,card_TyvBGv4G,545301,4604,176.59,BRL,approved,camilafreitas@hotmail.com,187.55.245.191,device_ZEwUjlwk,BR,"Rua Augusta 1942, Porto Alegre, RS",BR,BR
+txn_00356,2025-02-25T15:13:17.000Z,card_t5arAzQy,535350,7502,85.77,BRL,approved,beatriz.souza88@uol.com.br,200.193.122.250,device_RY9hlVqf,BR,"Rua da Mooca 828, Curitiba, PR",BR,BR
+txn_00357,2025-02-25T15:13:41.000Z,card_aIfWZRZY,535350,4747,371.08,BRL,approved,juliana.souza@uol.com.br,179.108.75.166,device_3jjTJJhP,BR,"Av. Interlagos 1307, Belo Horizonte, MG",BR,BR
+txn_00358,2025-02-25T15:14:55.000Z,card_EJ8dbsYz,422942,3103,245.54,BRL,declined,gabriela_rodrigues@terra.com.br,201.22.229.192,device_txLpAqS5,BR,"Rua Barão de Itapetininga 80, Salvador, BA",BR,BR
+txn_00359,2025-02-25T15:17:54.000Z,card_Fogzqs2H,457632,2201,234.94,BRL,declined,paulo_ferreira@hotmail.com,189.40.80.125,device_AmKYSKhM,BR,"Rua Bela Cintra 1204, Santos, SP",BR,BR
+txn_00360,2025-02-25T15:17:56.000Z,card_ogxJ71D2,457632,3619,236.84,BRL,approved,daniel_oliveira@outlook.com,177.38.109.7,device_SQGCyP3J,BR,"Rua Oscar Freire 123, Brasília, DF",BR,BR
+txn_00361,2025-02-25T15:17:59.551Z,card_EydBGdOd,491761,1921,38.57,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.28,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",DE,BR
+txn_00362,2025-02-25T15:20:40.615Z,card_Z3QVOmUo,352800,6590,29.31,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.12,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00363,2025-02-25T15:22:58.762Z,card_Z3QVOmUo,352800,6590,36.26,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.12,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00364,2025-02-25T15:25:23.775Z,card_OPY2ouMx,601100,2899,39.52,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.47,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00365,2025-02-25T15:25:47.000Z,card_3uMB1Bqe,405060,7288,200.29,BRL,approved,eduardo.vieira@gmail.com,187.55.234.97,device_LJgWDfCS,BR,"Rua Voluntários da Pátria 294, Belo Horizonte, MG",BR,BR
+txn_00366,2025-02-25T15:25:54.495Z,card_H01UvXzn,454314,2945,39.61,BRL,approved,compras.online.rj@gmail.com,192.168.50.13,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00367,2025-02-25T15:29:39.000Z,card_UFqoQnhO,402587,2995,125.67,BRL,approved,otavio.moreira@yahoo.com.br,189.40.175.55,device_GUsJgyVi,BR,"Rua Voluntários da Pátria 2019, Belo Horizonte, MG",BR,BR
+txn_00368,2025-02-25T15:30:15.000Z,card_0xWzpw8W,411111,2294,284.56,BRL,approved,vinicius_vieira@outlook.com,201.22.118.17,device_yE2TJcco,BR,"Rua da Mooca 1347, Salvador, BA",BR,BR
+txn_00369,2025-02-25T15:31:47.000Z,card_UvZxUOoY,411111,8590,372.14,BRL,approved,pedro_lopes@gmail.com,200.193.127.96,device_RbjyLEbX,BR,"Av. Rebouças 1124, Porto Alegre, RS",BR,BR
+txn_00370,2025-02-25T15:33:01.000Z,card_Samo0T4n,457632,9352,92.51,BRL,approved,jorge.almeida67@outlook.com,187.55.15.202,device_d7qoY0A0,BR,"Av. Interlagos 2050, Belo Horizonte, MG",BR,BR
+txn_00371,2025-02-25T15:36:06.951Z,card_pefYufxS,511234,6136,26.14,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.18,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00372,2025-02-25T15:36:25.000Z,card_tHdtkDqN,411111,9494,289.67,BRL,approved,henriquecardoso@yahoo.com.br,201.22.102.55,device_BBPXTrBZ,BR,"Rua Peixoto Gomide 2240, Salvador, BA",BR,BR
+txn_00373,2025-02-25T15:36:26.806Z,card_e9g0DZmm,411111,5971,32.11,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.11,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00374,2025-02-25T15:39:04.000Z,card_6a6WKvet,545301,7967,406.35,BRL,approved,otavio_silva@uol.com.br,179.108.62.111,device_AikRVSBt,BR,"Rua XV de Novembro 501, Belo Horizonte, MG",BR,BR
+txn_00375,2025-02-25T15:39:17.000Z,card_tHdtkDqN,411111,9494,420.36,BRL,approved,henriquecardoso@yahoo.com.br,201.22.102.55,device_BBPXTrBZ,BR,"Rua Peixoto Gomide 2240, Salvador, BA",BR,BR
+txn_00376,2025-02-25T15:40:53.805Z,card_eUTiRWt4,520088,4045,38.06,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.16,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",MX,BR
+txn_00377,2025-02-25T15:41:23.000Z,card_HaIAHLeu,457632,3795,83.96,BRL,approved,jorge.pinto@terra.com.br,186.214.43.233,device_dH5wvKZf,BR,"Av. Santo Amaro 2258, Campinas, SP",BR,BR
+txn_00378,2025-02-25T15:41:30.000Z,card_9Mc9Z2Tw,545301,9254,143.68,BRL,approved,paulo.moreira@yahoo.com.br,200.193.82.159,device_YrblxIo9,BR,"Rua Augusta 734, Brasília, DF",BR,BR
+txn_00379,2025-02-25T15:44:26.000Z,card_lEZbtVZk,401135,1792,453.37,BRL,approved,jorge.teixeira@outlook.com,191.37.206.202,device_Zy4ERhbr,BR,"Av. Brigadeiro Faria Lima 1683, Santos, SP",BR,BR
+txn_00380,2025-02-25T15:45:09.000Z,card_k52gKIzX,516220,9786,358.47,BRL,approved,marcos_lopes@yahoo.com.br,189.40.154.228,device_d1VA1SWB,BR,"Rua Voluntários da Pátria 2205, Recife, PE",BR,BR
+txn_00381,2025-02-25T15:45:09.764Z,card_EydBGdOd,491761,1921,19.9,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.49,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",DE,BR
+txn_00382,2025-02-25T15:45:21.669Z,card_nIDfsEmC,422942,9435,27.2,BRL,approved,super.deals.2025@gmail.com,192.168.50.45,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00383,2025-02-25T15:49:33.291Z,card_2YVGiEcm,539942,2267,36.04,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.43,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00384,2025-02-25T15:49:47.000Z,card_nSMdwrJt,539478,8550,280.89,BRL,pending,rafaela.nunes@terra.com.br,177.38.209.77,device_xe67fuDt,BR,"Av. Santo Amaro 1971, Santos, SP",BR,BR
+txn_00385,2025-02-25T15:50:00.215Z,card_i6lv62Y8,402587,8618,23.89,BRL,pending,compras.online.rj@gmail.com,192.168.50.44,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00386,2025-02-25T15:50:30.920Z,card_lppQkwX4,539478,8905,42.37,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.18,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00387,2025-02-25T15:54:41.000Z,card_rjHdpkvk,539478,6336,301.74,BRL,approved,paulolima@yahoo.com.br,201.22.123.97,device_v4Qlqroe,BR,"Rua Augusta 898, Florianópolis, SC",BR,BR
+txn_00388,2025-02-25T15:55:03.832Z,card_yUismKmQ,520088,7856,30.85,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.11,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",MX,BR
+txn_00389,2025-02-25T15:55:19.000Z,card_HpgSxx4X,401135,4816,92.05,BRL,approved,rafael_araujo@yahoo.com.br,187.55.175.55,device_iRDTVdgQ,BR,"Av. Brigadeiro Faria Lima 703, Porto Alegre, RS",BR,BR
+txn_00390,2025-02-25T15:56:13.823Z,card_yUismKmQ,520088,7856,44.73,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.41,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",MX,BR
+txn_00391,2025-02-25T15:58:18.485Z,card_snoPTtqq,410022,7368,19.81,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.29,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00392,2025-02-25T15:58:26.958Z,card_i6lv62Y8,402587,8618,25.65,BRL,approved,compras.online.rj@gmail.com,192.168.50.38,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00393,2025-02-25T16:00:14.000Z,card_t1KuxMKk,402587,3933,385.9,BRL,approved,rafaela_costa@hotmail.com,201.22.30.99,device_IwlQz2Jv,BR,"Rua José Bonifácio 1587, Santos, SP",BR,BR
+txn_00394,2025-02-25T16:01:29.000Z,card_0J041Gz2,539478,1527,53.16,BRL,approved,maria_mendes9@yahoo.com.br,177.38.37.182,device_qoSv9Mhq,BR,"Rua Peixoto Gomide 1407, Salvador, BA",BR,BR
+txn_00395,2025-02-25T16:03:19.342Z,card_Qi3KZR4v,516220,4631,16.51,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.46,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00396,2025-02-25T16:05:38.000Z,card_HvpR6XJA,405060,4799,282.61,BRL,approved,diegorodrigues37@outlook.com,177.38.41.219,device_v3tuTRdP,BR,"Rua Consolação 558, Florianópolis, SC",BR,BR
+txn_00397,2025-02-25T16:06:37.000Z,card_adhtgfBY,457632,4151,112.95,BRL,approved,ivan_santos@uol.com.br,200.193.188.90,device_dIMLTohH,BR,"Av. São João 2389, Rio de Janeiro, RJ",BR,BR
+txn_00398,2025-02-25T16:08:01.000Z,card_bnApL5WK,411111,4951,495.32,BRL,approved,otaviopinto89@uol.com.br,187.55.141.128,device_qBGOPk8x,BR,"Av. São João 1257, Recife, PE",BR,BR
+txn_00399,2025-02-25T16:08:28.993Z,card_UwE3X07P,530125,4002,44.48,BRL,approved,super.deals.2025@gmail.com,192.168.50.38,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00400,2025-02-25T16:08:47.000Z,card_qXdgfgh0,516220,8188,202.43,BRL,approved,viniciusgomes@outlook.com,200.193.102.35,device_bai94yxK,BR,"Av. Brigadeiro Faria Lima 1696, Belo Horizonte, MG",BR,BR
+txn_00401,2025-02-25T16:09:17.175Z,card_eL7wWkhg,356600,6240,41.79,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.43,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00402,2025-02-25T16:10:51.000Z,card_asszHnUS,545301,5406,162.8,BRL,approved,camila_pinto@hotmail.com,189.40.149.175,device_IxzeD9hh,BR,"Av. Paulista 1562, Curitiba, PR",BR,BR
+txn_00403,2025-02-25T16:10:55.000Z,card_NujU8FjC,535350,7332,351.63,BRL,approved,paulo.silva91@outlook.com,177.38.12.16,device_ZTcDd3Vq,BR,"Rua Consolação 180, Porto Alegre, RS",BR,BR
+txn_00404,2025-02-25T16:11:28.000Z,card_rRtyDADG,457632,1466,58.59,BRL,approved,gabriel.pereira7@gmail.com,177.38.248.89,device_ELF58mUy,BR,"Av. Paulista 1712, Fortaleza, CE",BR,BR
+txn_00405,2025-02-25T16:12:01.000Z,card_4bjcA37r,411111,4854,272.23,BRL,approved,leticia.moreira@yahoo.com.br,201.22.201.130,device_gwpls3qJ,BR,"Rua da Mooca 138, Salvador, BA",BR,BR
+txn_00406,2025-02-25T16:12:53.000Z,card_SmxXAEjw,411111,1994,251.24,BRL,approved,carlosalmeida@hotmail.com,191.37.253.142,device_e2uSCTxX,BR,"Av. São João 246, Brasília, DF",BR,BR
+txn_00407,2025-02-25T16:14:30.000Z,card_qB4Kavt3,411111,5297,183.05,BRL,approved,fernanda_barbosa17@outlook.com,186.214.19.30,device_QqoNLT1S,BR,"Av. Interlagos 2115, Salvador, BA",BR,BR
+txn_00408,2025-02-25T16:14:50.000Z,card_rjHdpkvk,539478,6336,209.9,BRL,approved,paulolima@yahoo.com.br,201.22.123.97,device_v4Qlqroe,BR,"Rua Augusta 898, Florianópolis, SC",BR,BR
+txn_00409,2025-02-25T16:15:40.695Z,card_6pqMM0yx,475129,6372,39.88,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.29,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00410,2025-02-25T16:15:53.000Z,card_JSmF4PQI,535350,9713,164.66,BRL,approved,beatriz.teixeira@uol.com.br,187.55.246.202,device_JJLMhjPm,BR,"Rua Haddock Lobo 1793, Santos, SP",BR,BR
+txn_00411,2025-02-25T16:15:57.000Z,card_IpnAjgHT,405060,8016,199.52,BRL,approved,mariaalmeida@yahoo.com.br,189.40.200.127,device_8mt3SDgF,BR,"Rua Voluntários da Pátria 20, Fortaleza, CE",BR,BR
+txn_00412,2025-02-25T16:16:01.000Z,card_DEAZVfDz,402587,1382,327.55,BRL,approved,carlos_nascimento@yahoo.com.br,179.108.184.11,device_2KV7wLn9,BR,"Av. Santo Amaro 1189, Florianópolis, SC",BR,BR
+txn_00413,2025-02-25T16:17:30.882Z,card_r6F5Xq9k,501041,8459,21.15,BRL,declined,marketplace.buyer99@hotmail.com,192.168.50.16,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",AR,BR
+txn_00414,2025-02-25T16:18:40.014Z,card_snoPTtqq,410022,7368,30.74,BRL,declined,marketplace.buyer99@hotmail.com,192.168.50.18,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00415,2025-02-25T16:19:28.079Z,card_0RlWq1is,501041,6955,35.14,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.47,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",AR,BR
+txn_00416,2025-02-25T16:19:57.045Z,card_vIz4afu8,491761,3483,22.93,BRL,approved,compras.online.rj@gmail.com,192.168.50.18,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",DE,BR
+txn_00417,2025-02-25T16:20:11.000Z,card_T3i40Tyf,545301,4239,453.22,BRL,approved,otaviomendes@hotmail.com,186.214.78.79,device_FTcS0MU7,BR,"Av. São João 2132, São Paulo, SP",BR,BR
+txn_00418,2025-02-25T16:20:25.022Z,card_lppQkwX4,539478,8905,33.65,BRL,declined,super.deals.2025@gmail.com,192.168.50.33,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00419,2025-02-25T16:20:56.406Z,card_gqwKssuV,410022,2745,38.66,BRL,approved,compras.online.rj@gmail.com,192.168.50.36,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00420,2025-02-25T16:21:30.935Z,card_eL7wWkhg,356600,6240,26.79,BRL,declined,marketplace.buyer99@hotmail.com,192.168.50.13,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00421,2025-02-25T16:23:24.000Z,card_cDUPLJNA,402587,7955,439.99,BRL,declined,thiago_vieira73@terra.com.br,189.40.182.188,device_8puRsb0G,BR,"Rua Barão de Itapetininga 1885, Campinas, SP",BR,BR
+txn_00422,2025-02-25T16:24:25.443Z,card_vIz4afu8,491761,3483,38.11,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.29,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",DE,BR
+txn_00423,2025-02-25T16:24:27.000Z,card_RKiFmCIq,535350,7481,111.08,BRL,approved,maria_freitas@gmail.com,191.37.204.204,device_gdOgt7sb,BR,"Rua Peixoto Gomide 721, Brasília, DF",BR,BR
+txn_00424,2025-02-25T16:26:24.000Z,card_9JFsurzG,411111,4502,412.3,BRL,approved,fabio_ribeiro30@yahoo.com.br,186.214.167.135,device_JjsaVYqZ,BR,"Rua José Bonifácio 661, Recife, PE",BR,BR
+txn_00425,2025-02-25T16:26:53.000Z,card_XoCScyk3,457632,3340,464.08,BRL,approved,fabiolima24@yahoo.com.br,179.108.113.133,device_oDEMsICO,BR,"Rua José Bonifácio 2379, Curitiba, PR",BR,BR
+txn_00426,2025-02-25T16:33:42.000Z,card_LSNGcrrh,545301,4902,395.47,BRL,approved,eduardo_souza@outlook.com,179.108.210.5,device_1XFuOxge,BR,"Av. Santo Amaro 2256, Porto Alegre, RS",BR,BR
+txn_00427,2025-02-25T16:33:51.320Z,card_r6F5Xq9k,501041,8459,31.97,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.22,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",AR,BR
+txn_00428,2025-02-25T16:34:37.302Z,card_iunHNbw0,454313,1175,40.03,BRL,declined,super.deals.2025@gmail.com,192.168.50.46,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00429,2025-02-25T16:37:53.901Z,card_UwE3X07P,530125,4002,22.74,BRL,approved,ofertas.dia.br@outlook.com,192.168.50.30,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",US,BR
+txn_00430,2025-02-25T16:39:03.000Z,card_07PdhNu4,545301,9530,59.32,BRL,approved,beatrizmartins@uol.com.br,201.22.77.32,device_AUdgSBiN,BR,"Av. Rebouças 2358, Belo Horizonte, MG",BR,BR
+txn_00431,2025-02-25T16:39:20.000Z,card_1CyZ4HWr,535350,8956,376.62,BRL,approved,hugo.costa82@outlook.com,187.55.168.62,device_WtOmbUf6,BR,"Rua Barão de Itapetininga 131, Florianópolis, SC",BR,BR
+txn_00432,2025-02-25T16:40:24.685Z,card_OgwMEQcF,356600,7583,21,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.13,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00433,2025-02-25T16:40:29.000Z,card_4aeaBQF8,411111,9864,293.7,BRL,approved,juliana_teixeira@gmail.com,201.22.112.193,device_DWXbltDO,BR,"Rua Vergueiro 1039, Belo Horizonte, MG",BR,BR
+txn_00434,2025-02-25T16:41:53.923Z,card_OgwMEQcF,356600,7583,20.33,BRL,approved,marketplace.buyer99@hotmail.com,192.168.50.10,device_NET_E5F6,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",JP,BR
+txn_00435,2025-02-25T16:44:04.434Z,card_H01UvXzn,454314,2945,37.25,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.15,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00436,2025-02-25T16:45:16.000Z,card_t4ODmQ29,545301,2068,61.81,BRL,declined,henrique.pereira50@outlook.com,177.38.194.47,device_ltG24Vca,BR,"Rua XV de Novembro 2235, Salvador, BA",BR,BR
+txn_00437,2025-02-25T16:45:29.000Z,card_JASG6Z3A,535350,5724,38.19,BRL,approved,ricardo.martins@outlook.com,201.22.97.204,device_Ohl56kwR,BR,"Av. São João 712, Fortaleza, CE",BR,BR
+txn_00438,2025-02-25T16:46:18.000Z,card_RjmJyiIs,405060,6206,283.87,BRL,approved,henrique_pereira@uol.com.br,177.38.239.63,device_doEQCody,BR,"Rua Voluntários da Pátria 1166, Campinas, SP",BR,BR
+txn_00439,2025-02-25T16:47:06.000Z,card_eWqbsSKO,411111,1063,434.72,BRL,approved,wagner.silva62@uol.com.br,189.40.89.223,device_dZUyqVRd,BR,"Rua Haddock Lobo 2260, Porto Alegre, RS",BR,BR
+txn_00440,2025-02-25T16:50:31.000Z,card_lw9KKC19,545301,2970,290.41,BRL,approved,igornunes27@outlook.com,200.193.132.240,device_uDRXiypC,BR,"Rua José Bonifácio 2270, Salvador, BA",BR,BR
+txn_00441,2025-02-25T16:53:38.158Z,card_iunHNbw0,454313,1175,27.32,BRL,approved,loja.favorita.sp@yahoo.com.br,192.168.50.26,device_NET_C3D4,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",GB,BR
+txn_00442,2025-02-25T16:56:52.461Z,card_e9g0DZmm,411111,5971,22.35,BRL,declined,super.deals.2025@gmail.com,192.168.50.47,device_NET_A1B2,BR,"Av Paulista 1000 Apt 42, São Paulo, SP",BR,BR
+txn_00443,2025-02-25T16:58:45.000Z,card_Wvfb43Th,539478,4448,245.25,BRL,approved,andre_vieira20@uol.com.br,177.38.110.197,device_VyOyX0gZ,BR,"Av. Ipiranga 2244, Recife, PE",BR,BR
+txn_00444,2025-02-25T16:59:00.000Z,card_oZFn7jKd,405060,9680,117.86,BRL,approved,juliana.melo@gmail.com,189.40.137.161,device_lIRrl4T0,BR,"Av. Santo Amaro 1811, Campinas, SP",BR,BR
+txn_00445,2025-02-25T16:59:53.000Z,card_yQn53VEh,411111,3163,273.32,BRL,approved,guilherme_melo12@gmail.com,200.193.251.50,device_assBBAb2,BR,"Rua Voluntários da Pátria 1788, Brasília, DF",BR,BR
+txn_00446,2025-02-25T17:07:39.000Z,card_s9rucVG8,405060,8663,111.89,BRL,approved,pedro_lopes@terra.com.br,200.193.100.224,device_Hf9lSX3k,BR,"Rua Oscar Freire 1875, São Paulo, SP",BR,BR
+txn_00447,2025-02-25T17:14:14.000Z,card_3O5jrqXe,539478,7253,413.21,BRL,approved,matheus_mendes@outlook.com,201.22.1.191,device_b82F1ONv,BR,"Av. Interlagos 1116, Salvador, BA",BR,BR
+txn_00448,2025-02-25T17:24:06.000Z,card_4bjcA37r,411111,4854,289.79,BRL,approved,leticia.moreira@yahoo.com.br,201.22.201.130,device_gwpls3qJ,BR,"Rua da Mooca 138, Salvador, BA",BR,BR
+txn_00449,2025-02-25T17:26:26.000Z,card_I3JopneZ,539478,2483,161.16,BRL,approved,ivan.araujo31@gmail.com,187.55.208.158,device_lXn59yZA,BR,"Av. Brigadeiro Faria Lima 2021, Belo Horizonte, MG",BR,BR
+txn_00450,2025-02-25T17:26:35.000Z,card_HfHAMh1v,545301,8584,385.03,BRL,approved,rafael.pereira15@hotmail.com,179.108.189.178,device_RFyAuTxB,BR,"Rua Consolação 1753, Campinas, SP",BR,BR
+txn_00451,2025-02-25T17:26:58.000Z,card_bnApL5WK,411111,4951,429.23,BRL,approved,otaviopinto89@uol.com.br,187.55.141.128,device_qBGOPk8x,BR,"Av. São João 1257, Recife, PE",BR,BR
+txn_00452,2025-02-25T17:27:55.000Z,card_FogtK4HO,401135,7629,202.41,BRL,approved,rafael.mendes@yahoo.com.br,200.193.139.102,device_UK7Mx2YW,BR,"Av. Brigadeiro Faria Lima 1810, Fortaleza, CE",BR,BR
+txn_00453,2025-02-25T17:27:57.000Z,card_LCRYypui,405060,8932,1027.48,BRL,approved,marcos.teixeira.art@gmail.com,179.108.215.226,device_qVpBlGlx,BR,"Rua Haddock Lobo 1475, Florianópolis, SC",BR,BR
+txn_00454,2025-02-25T17:29:09.000Z,card_GQ5aHANE,535350,7651,218.63,BRL,approved,leonardogomes@uol.com.br,179.108.106.129,device_Q05JIZwC,BR,"Rua Vergueiro 58, Santos, SP",BR,BR
+txn_00455,2025-02-25T17:34:59.000Z,card_ezRGXizI,457632,9132,213.92,BRL,approved,carlosramos@yahoo.com.br,186.214.199.29,device_tmNbwBeo,BR,"Rua XV de Novembro 2187, São Paulo, SP",BR,BR
+txn_00456,2025-02-25T17:39:17.000Z,card_jEv7KE8f,545301,5357,193.71,BRL,approved,guilherme_gomes@yahoo.com.br,179.108.127.178,device_9ym3z2PX,BR,"Rua Peixoto Gomide 830, Florianópolis, SC",BR,BR
+txn_00457,2025-02-25T17:40:51.000Z,card_cgcJPv6J,516220,3357,465.1,BRL,approved,andre.rodrigues@uol.com.br,177.38.8.196,device_mKcaJCxr,BR,"Rua Voluntários da Pátria 2375, Recife, PE",BR,BR
+txn_00458,2025-02-25T17:46:00.000Z,card_5iZWRhx2,457632,7460,175.8,BRL,approved,hugo.freitas@outlook.com,177.38.12.170,device_uQ0uriU7,BR,"Rua Haddock Lobo 83, Rio de Janeiro, RJ",BR,BR
+txn_00459,2025-02-25T17:52:26.000Z,card_UdycNMj8,411111,3364,89.88,BRL,approved,throwaway_shop@tutanota.com,187.55.178.15,device_Bg4hGqyf,BR,"Rua Barão de Itapetininga 2379, Belo Horizonte, MG",BR,BR
+txn_00460,2025-02-25T19:41:41.000Z,card_4b18NaQG,543820,5017,174.86,BRL,approved,pierre.dupont@yahoo.fr,189.40.239.34,device_XTmdYEYo,BR,"Av. Santo Amaro 1301, Santos, SP",FR,BR
